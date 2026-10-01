@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>404: Route Not Found | LagosProject</title>
+    <meta name="description" content="The requested page could not be located in the LagosProject research laboratory."/>
+    <link rel="shortcut icon" type="image/x-icon" href="favicon.ico" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Montserrat:wght@700;800&family=Fira+Code:wght@400;500&display=swap" />
+    <link rel="stylesheet" type="text/css" href="index.css" />
+    <script src="background.js" defer></script>
+  </head>
+  <body>
+    <header class="header">
+      <div class="container header-container">
+        <a href="./" class="logo" id="nav-logo">
+          <picture>
+            <source srcset="img/logo.webp" type="image/webp" />
+            <img class="logo-img" src="img/logo.png" alt="LagosProject Logo" width="32" height="32" decoding="async" />
+          </picture>
+          <span class="logo-text">LagosProject</span>
+        </a>
+        <nav class="nav-links">
+          <a href="./" class="nav-link">
+            <span>Laboratory</span>
+          </a>
+          <a href="./#matrix-section" class="nav-link">
+            <span>Repositories</span>
+          </a>
+          <a href="./profiles/" class="nav-link">
+            <span>Profiles</span>
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container" style="display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 80vh; text-align: center; padding-top: 120px;">
+      <div style="font-family: var(--font-heading); font-size: 6rem; font-weight: 800; background: var(--accent-white-gradient); -webkit-background-clip: text; -webkit-text-fill-color: transparent; line-height: 1; margin-bottom: 1rem;">
+        404
+      </div>
+      
+      <div class="terminal-window" style="max-width: 600px; width: 100%; margin-bottom: 2.5rem; text-align: left;">
+        <div class="terminal-header">
+          <div class="terminal-dots">
+            <div class="terminal-dot red"></div>
+            <div class="terminal-dot yellow"></div>
+            <div class="terminal-dot green"></div>
+          </div>
+          <div class="terminal-title">error_404.sh</div>
+          <div style="width: 52px;"></div>
+        </div>
+        <div class="terminal-body" style="font-family: var(--font-mono); font-size: 0.9rem; line-height: 1.6;">
+          <div><span class="terminal-prompt">lagosproject@research:~$</span> verify_route --target "<span id="missing-path" style="color: var(--accent-yellow);"></span>"</div>
+          <div style="color: #ef4444; margin-top: 6px;">[FATAL] Error 404: Target route or resource not indexed in laboratory registry.</div>
+          <div style="color: var(--text-muted); margin-top: 4px;">Status: Redirecting to laboratory command center...</div>
+        </div>
+      </div>
+
+      <div style="display: flex; gap: 1rem; flex-wrap: wrap; justify-content: center;">
+        <a href="./" class="btn btn-blue" style="padding: 12px 28px; font-size: 1rem;">
+          <svg viewBox="0 0 24 24" style="width: 18px; height: 18px;"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></svg>
+          <span>Return to Laboratory</span>
+        </a>
+        <a href="./#matrix-section" class="btn" style="background: rgba(255, 255, 255, 0.05); border: 1px solid var(--border-card); color: var(--text-primary); padding: 12px 24px;">
+          <span>Explore 26 Repositories</span>
+        </a>
+      </div>
+    </main>
+
+    <footer class="footer" style="padding: 30px 0; border-top: 1px solid rgba(255, 255, 255, 0.05); text-align: center;">
+      <p class="copyright">© 2026 Pablo Fernández Lagos (LagosProject). Open Source.</p>
+    </footer>
+
+    <script>
+      document.getElementById('missing-path').textContent = window.location.pathname || '/unknown';
+    </script>
+  </body>
+</html>

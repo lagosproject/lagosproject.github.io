@@ -2,16 +2,147 @@
 <html lang="en">
   <head>
     <meta charset="utf-8" />
-    <meta name="description" content="Discover the Digital Laboratory of Pablo Fernández Lagos (LagosProject), featuring cutting-edge projects in clinical bioinformatics, artificial intelligence, software engineering, and creative voxel art."/>
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pablo Fernández Lagos | Computer Engineer · M.Sc. AI · M.Sc. Bioinformatics</title>
+    <meta name="description" content="Official laboratory & research hub of Pablo Fernández Lagos (LagosProject). Computer Engineer with Dual Master's in AI and Bioinformatics. Discover open-source clinical sequencing software, VVC neural video coding research, and native mobile apps."/>
+    <meta name="keywords" content="Pablo Fernández Lagos, LagosProject, bioinformatics, Sanger sequencing, PS Analyzer, Bio-Engine, StockTaggerIA, PAVEN, Koya Launcher, Jetpack Compose, Tauri, genomic variants, open source, AI engineer"/>
+    <meta name="author" content="Pablo Fernández Lagos"/>
     <meta name="google-site-verification" content="google34f995c5b6e35f88" />
-    <title>LagosProject - Digital Laboratory storefront</title>
+    
+    <!-- Canonical & Alternate Multilingual Links -->
+    <link rel="canonical" href="https://lagosproject.github.io/" />
+    <link rel="alternate" hreflang="x-default" href="https://lagosproject.github.io/" />
+    <link rel="alternate" hreflang="en" href="https://lagosproject.github.io/" />
+    <link rel="alternate" hreflang="es" href="https://lagosproject.github.io/es/" />
+    <link rel="alternate" hreflang="fr" href="https://lagosproject.github.io/fr/" />
+
+    <!-- Open Graph / Social Sharing -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://lagosproject.github.io/" />
+    <meta property="og:title" content="Pablo Fernández Lagos | Computer Engineer · M.Sc. AI · M.Sc. Bioinformatics" />
+    <meta property="og:description" content="Official laboratory & research hub of Pablo Fernández Lagos (LagosProject). Computer Engineer with Dual Master's in AI and Bioinformatics. Discover open-source clinical sequencing software, VVC neural video coding research, and native mobile apps." />
+    <meta property="og:image" content="https://lagosproject.github.io/img/profile-avatar.jpg" />
+    
+    <!-- Twitter / X Cards -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:url" content="https://lagosproject.github.io/" />
+    <meta name="twitter:title" content="Pablo Fernández Lagos | Computer Engineer · M.Sc. AI · M.Sc. Bioinformatics" />
+    <meta name="twitter:description" content="Official laboratory & research hub of Pablo Fernández Lagos (LagosProject). Computer Engineer with Dual Master's in AI and Bioinformatics. Discover open-source clinical sequencing software, VVC neural video coding research, and native mobile apps." />
+    <meta name="twitter:image" content="https://lagosproject.github.io/img/profile-avatar.jpg" />
+
     <link rel="shortcut icon" type="image/x-icon" href="favicon.ico" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@500;700;800&family=Fira+Code:wght@400;500&display=swap" />
+    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@500;700;800&family=Fira+Code:wght@400;500&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'" />
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@500;700;800&family=Fira+Code:wght@400;500&display=swap" /></noscript>
     <link rel="stylesheet" type="text/css" href="index.css" />
+    
+    <!-- Structured Data (JSON-LD) -->
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://lagosproject.github.io/#person",
+      "name": "Pablo Fern\u00e1ndez Lagos",
+      "alternateName": "lagosproject",
+      "url": "https://lagosproject.github.io/",
+      "jobTitle": "Computer Engineer \u00b7 M.Sc. AI \u00b7 M.Sc. Bioinformatics",
+      "alumniOf": "Universidad Polit\u00e9cnica de Madrid (UPM)",
+      "knowsAbout": [
+        "Clinical Bioinformatics",
+        "Sanger Sequencing",
+        "Artificial Intelligence",
+        "Deep Learning",
+        "Perceptual Video Coding",
+        "Android Development",
+        "Kotlin",
+        "Tauri"
+      ],
+      "sameAs": [
+        "https://github.com/lagosproject",
+        "https://orcid.org/0009-0006-1833-1387",
+        "https://www.linkedin.com/in/pabloferlagos",
+        "https://huggingface.co/lagosproject",
+        "https://www.kaggle.com/g5fighter",
+        "https://lagosproject.itch.io/",
+        "https://sketchfab.com/lagosproject"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://lagosproject.github.io/#website",
+      "url": "https://lagosproject.github.io/",
+      "name": "Pablo Fern\u00e1ndez Lagos (LagosProject) Digital Laboratory",
+      "publisher": {
+        "@id": "https://lagosproject.github.io/#person"
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "PS Analyzer",
+      "applicationCategory": "HealthApplication, DeveloperApplication",
+      "operatingSystem": "Windows, macOS, Linux",
+      "description": "Comprehensive local-first Sanger sequencing chromatogram analysis and clinical reporting tool.",
+      "codeRepository": "https://github.com/lagosproject/ps-analyzer",
+      "author": {
+        "@id": "https://lagosproject.github.io/#person"
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "PAVEN",
+      "applicationCategory": "MultimediaApplication, ResearchApplication",
+      "operatingSystem": "Cross-platform (Python / PyTorch)",
+      "description": "Perceptual Algorithm for Versatile video Encoding using Neural networks (Elsevier EAAI 2025).",
+      "codeRepository": "https://github.com/lagosproject/paven",
+      "downloadUrl": "https://huggingface.co/lagosproject/paven",
+      "author": {
+        "@id": "https://lagosproject.github.io/#person"
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "StockTaggerIA",
+      "applicationCategory": "MultimediaApplication, DeveloperApplication",
+      "operatingSystem": "Cross-platform (Go)",
+      "description": "AI-powered stock photography SEO metadata and auto-tagging tool via Google Gemini Vision AI.",
+      "codeRepository": "https://github.com/lagosproject/StockTaggerIA",
+      "author": {
+        "@id": "https://lagosproject.github.io/#person"
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "Koya Launcher",
+      "applicationCategory": "PersonalizationApplication",
+      "operatingSystem": "Android",
+      "description": "Minimalist Android home launcher designed to reduce digital distractions.",
+      "codeRepository": "https://github.com/lagosproject/koya-launcher",
+      "installUrl": "https://play.google.com/store/apps/details?id=com.lagosproject.koya",
+      "author": {
+        "@id": "https://lagosproject.github.io/#person"
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "NodeBoard",
+      "applicationCategory": "GameApplication",
+      "operatingSystem": "Web",
+      "description": "High-velocity, local-first narrative and tactical command console for tabletop RPG Game Masters.",
+      "codeRepository": "https://github.com/lagosproject/nodeboard",
+      "author": {
+        "@id": "https://lagosproject.github.io/#person"
+      }
+    }
+  ]
+}
+    </script>
+
     <script src="background.js" defer></script>
+    <script src="data/repositories.js" defer></script>
+    <script src="matrix.js" defer></script>
   </head>
   <body>
     <!-- Header / Navigation -->
@@ -29,20 +160,43 @@
             <span>Bioinformatics</span>
           </a>
           <a href="#pillar-b" class="nav-link" id="nav-ai">
-            <span>AI Solutions</span>
+            <span>AI & Research</span>
           </a>
-          <a href="#pillar-c" class="nav-link" id="nav-creative">
-            <span>Creative Sandbox</span>
+          <a href="#studio-section" class="nav-link" id="nav-studio">
+            <span>Studio & Apps</span>
           </a>
-          <a href="./profiles/" class="nav-link" id="nav-profiles">
+          <a href="#matrix-section" class="nav-link" id="nav-repos">
+            <span>Repositories</span>
+          </a>
+          <a href="profiles/" class="nav-link" id="nav-profiles">
             <svg viewBox="0 0 24 24">
               <path d="M3.9 12c0-1.71 1.39-3.1 3.1-3.1h4V7H7c-2.76 0-5 2.24-5 5s2.24 5 5 5h4v-1.9H7c-1.71 0-3.1-1.39-3.1-3.1zM8 13h8v-2H8v2zm9-6h-4v1.9h4c1.71 0 3.1 1.39 3.1 3.1s-1.39 3.1-3.1 3.1h-4V17h4c2.76 0 5-2.24 5-5s-2.24-5-5-5z"/>
             </svg>
             <span>Profiles</span>
           </a>
-          <a href="archives.html" class="nav-link" id="nav-archives">
-            <span>Archives</span>
-          </a>
+
+          <!-- Minimal Language Dropdown -->
+          <div class="lang-dropdown" id="lang-dropdown">
+            <button class="lang-dropdown-btn" type="button" aria-haspopup="true" aria-expanded="false" aria-label="Language: EN">
+              <span class="globe-icon">🌐</span>
+              <span class="current-lang-code">EN</span>
+              <span class="lang-chevron">▾</span>
+            </button>
+            <div class="lang-dropdown-menu" role="menu">
+              <a href="./" class="lang-dropdown-item active" hreflang="en" role="menuitem">
+                <span>English</span>
+                <span class="lang-badge">EN</span>
+              </a>
+              <a href="./es/" class="lang-dropdown-item " hreflang="es" role="menuitem">
+                <span>Español</span>
+                <span class="lang-badge">ES</span>
+              </a>
+              <a href="./fr/" class="lang-dropdown-item " hreflang="fr" role="menuitem">
+                <span>Français</span>
+                <span class="lang-badge">FR</span>
+              </a>
+            </div>
+          </div>
         </nav>
       </div>
     </header>
@@ -51,9 +205,14 @@
     <main class="container">
       
       <!-- Hero Section -->
-      <section class="hero" id="hero-section">
-        <div class="hero-title-container">
-          <h1 class="hero-title-3d">LagosProject</h1>
+      <section class="hero" id="hero-section" style="padding-top: 150px; text-align: center;">
+        <div class="hero-title-container" style="height: auto; margin-bottom: 0.5rem;">
+          <h1 class="hero-title-3d" style="font-size: 3.5rem; letter-spacing: -1.5px; margin: 0;">Pablo Fernández Lagos</h1>
+        </div>
+        <div style="margin-bottom: 2rem;">
+          <span style="display: inline-block; font-family: var(--font-mono); font-size: 0.95rem; color: var(--accent-blue); background: rgba(0, 163, 255, 0.08); border: 1px solid rgba(0, 163, 255, 0.25); padding: 6px 18px; border-radius: 20px; letter-spacing: 0.5px;">
+            Computer Engineer · M.Sc. Artificial Intelligence · M.Sc. Bioinformatics
+          </span>
         </div>
         
         <div class="terminal-window">
@@ -67,68 +226,40 @@
             <div style="width: 52px;"></div>
           </div>
           <div class="terminal-body">
-            <span class="terminal-prompt">lagosproject@dev:~$</span>
+            <span class="terminal-prompt">lagosproject@research:~$</span>
             <span id="typewriter"></span>
           </div>
         </div>
       </section>
 
-      <!-- Identity & Mission Section -->
-      <section class="pillars-section" id="about-section">
-        
-        <!-- Three Columns representing Strategic Pillars -->
-        <div class="pillars-grid">
-          
-          <!-- Pillar A Card -->
-          <a href="#pillar-a" class="pillar-card pillar-a">
-            <span class="pillar-icon">🧬</span>
-            <h2 class="pillar-title">Clinical Bioinformatics</h2>
-            <p class="pillar-desc">
-              High-performance genomic analyzers, variant-calling backends, and live browser-based DNA embedding UMAP visualizers.
-            </p>
-            <span class="pillar-action">Explore Command Center &rarr;</span>
-          </a>
-
-          <!-- Pillar B Card -->
-          <a href="#pillar-b" class="pillar-card pillar-b">
-            <span class="pillar-icon">🧠</span>
-            <h2 class="pillar-title">AI Solutions</h2>
-            <p class="pillar-desc">
-              Research-driven ML classification pipelines, neural voice conversion tools, and ViT/DETR zero-shot computer vision utilities.
-            </p>
-            <span class="pillar-action">Enter Utility Wing &rarr;</span>
-          </a>
-
-          <!-- Pillar C Card -->
-          <a href="#pillar-c" class="pillar-card pillar-c">
-            <span class="pillar-icon">🎨</span>
-            <h2 class="pillar-title">Creative Sandbox</h2>
-            <p class="pillar-desc">
-              Arcade game experiments exploring retro mechanics, low-poly 3D voxel galleries, and vocalist-centric audio utilities.
-            </p>
-            <span class="pillar-action">Visit Sandbox &rarr;</span>
-          </a>
-        </div>
-      </section>
-
-      <!-- Pillar A Details: The Clinical Command Center -->
+      <!-- ====================================================================
+           TIER 1: CLINICAL BIOINFORMATICS & HIGH-PERFORMANCE GENOMICS
+           ==================================================================== -->
       <section class="section" id="pillar-a">
         <div class="section-grid">
           <div class="section-info">
             <h2 class="section-title">🧬 The Clinical Command Center</h2>
-            <p class="section-text">
-              We build unified, clinical-grade bioinformatics software systems. Our flagship workflow combines <strong>PS Analyzer</strong> and <strong>Bio-Engine</strong> into a high-performance Sanger sequence variant interpretation ecosystem.
-            </p>
+            <p class="section-text">I engineer unified, clinical-grade bioinformatics software systems. My flagship workflow combines <strong>PS Analyzer</strong> and <strong>Bio-Engine</strong> into a high-performance Sanger sequence variant interpretation ecosystem.</p>
             <p class="section-text" style="font-size: 0.95rem; border-left: 2px solid var(--accent-blue); padding-left: 1rem; color: var(--text-secondary);">
               <strong>PS Analyzer</strong> provides the secure, local-first Angular/Tauri interface for clinical variant visualization, while <strong>Bio-Engine</strong> operates as the asynchronous Python backend, handling heavy alignments with Tracy and functional predictions with VEP.
             </p>
-            <div class="stack-badges">
+            <div class="stack-badges" style="margin-bottom: 1.5rem;">
               <span class="stack-badge">Angular</span>
               <span class="stack-badge">Tauri</span>
               <span class="stack-badge">Python</span>
               <span class="stack-badge">Rust</span>
               <span class="stack-badge">Tracy</span>
               <span class="stack-badge">VEP</span>
+            </div>
+            <div style="display: flex; flex-wrap: wrap; gap: 1rem;">
+              <a href="https://github.com/lagosproject/ps-analyzer" target="_blank" rel="noopener noreferrer" class="btn btn-blue" style="padding: 10px 18px; font-size: 0.9rem;">
+                <svg viewBox="0 0 24 24" style="width: 18px; height: 18px; fill: currentColor;"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+                <span>PS Analyzer on GitHub</span>
+              </a>
+              <a href="https://github.com/lagosproject/bio-engine" target="_blank" rel="noopener noreferrer" class="btn btn-green" style="padding: 10px 18px; font-size: 0.9rem;">
+                <svg viewBox="0 0 24 24" style="width: 18px; height: 18px; fill: currentColor;"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+                <span>Bio-Engine on GitHub</span>
+              </a>
             </div>
           </div>
           <div class="card-wrapper">
@@ -145,9 +276,7 @@
               </div>
               <div class="sanger-body">
                 <canvas id="sanger-canvas"></canvas>
-                <div class="sanger-sequence-row" id="sanger-sequence">
-                  <!-- dynamically filled with bases -->
-                </div>
+                <div class="sanger-sequence-row" id="sanger-sequence"></div>
               </div>
               <div class="sanger-footer">
                 <div class="sanger-variant-badge" id="sanger-variant-badge">
@@ -179,15 +308,16 @@
           </div>
           <div class="section-info">
             <h3 class="section-subtitle">🧬 DNAEmbeddings UMAP Explorer</h3>
-            <p class="section-text">
-              Our <strong>ALPHAGenome UMAP Explorer</strong> is a standout bioinformatics asset designed to visualize genomic bin and pathway embeddings. It runs entirely locally in your browser with zero server latency.
-            </p>
-            <a href="https://lagosproject.github.io/DNAEmbeddings/" target="_blank" class="btn btn-blue" id="launch-umap-btn">
-              <svg viewBox="0 0 24 24">
-                <path d="M19 19H5V5h7V3H5c-1.11 0-2 .9-2 2v14c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2v-7h-2v7zM14 3v2h3.59l-9.83 9.83 1.41 1.41L19 6.41V10h2V3h-7z"/>
-              </svg>
-              <span>Launch Live Demo</span>
-            </a>
+            <p class="section-text">The <strong>ALPHAGenome UMAP Explorer</strong> is an interactive bioinformatics tool I developed to visualize genomic bin and pathway embeddings. It runs entirely locally in your browser with zero server latency.</p>
+            <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+              <a href="https://lagosproject.github.io/DNAEmbeddings/" target="_blank" rel="noopener noreferrer" class="btn btn-blue" id="launch-umap-btn">
+                <svg viewBox="0 0 24 24"><path d="M19 19H5V5h7V3H5c-1.11 0-2 .9-2 2v14c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2v-7h-2v7zM14 3v2h3.59l-9.83 9.83 1.41 1.41L19 6.41V10h2V3h-7z"/></svg>
+                <span>Launch Live Demo</span>
+              </a>
+              <a href="https://github.com/lagosproject/DNAEmbeddings" target="_blank" rel="noopener noreferrer" class="btn" style="background: rgba(255, 255, 255, 0.05); border: 1px solid var(--border-card); color: var(--text-primary);">
+                <span>GitHub Repo</span>
+              </a>
+            </div>
           </div>
         </div>
 
@@ -195,31 +325,35 @@
         <div style="margin-top: 4rem; text-align: center;">
           <h3 class="section-subtitle" style="font-size: 1.5rem; margin-bottom: 0.5rem;">📚 Academic Rigor & Publications</h3>
           <p class="section-text" style="max-width: 600px; margin: 0 auto 1.5rem auto; font-size: 0.95rem;">
-            Grounding our software design in peer-reviewed neural network architectures and video coding research.
+            Grounding my software engineering in peer-reviewed neural network architectures and video coding research.
           </p>
           
           <div class="publications-grid">
-            <!-- Paper 1 -->
+            <!-- Paper 1: PAVEN -->
             <div class="publication-card">
-              <div class="pub-badge">EAAI Journal (Elsevier)</div>
+              <div class="pub-badge">EAAI Journal (Elsevier 2025)</div>
               <h4 class="pub-title">PAVEN: A Perceptual Algorithm for Versatile Video Encoding using Neural Networks</h4>
               <p class="pub-authors">P. Fernández-Lagos, B. Ríos, H. Kalva, G. Cebrián-Márquez, G. Vigueras, A. J. Díaz-Honrubia</p>
-              <div class="pub-meta">
-                <span>Published: Nov 2025</span>
-                <a href="https://doi.org/10.1016/j.engappai.2025.111664" target="_blank" class="pub-link">
+              <div class="pub-meta" style="flex-wrap: wrap; gap: 0.75rem;">
+                <a href="https://doi.org/10.1016/j.engappai.2025.111664" target="_blank" rel="noopener noreferrer" class="pub-link">
                   <span>DOI: 10.1016/j.engappai.2025.111664</span>
+                </a>
+                <a href="https://github.com/lagosproject/paven" target="_blank" rel="noopener noreferrer" class="pub-link" style="color: var(--accent-blue);">
+                  <span>GitHub Source</span>
+                </a>
+                <a href="https://huggingface.co/lagosproject/paven" target="_blank" rel="noopener noreferrer" class="pub-link" style="color: #f59e0b; font-weight: 600;">
+                  <span>🤗 Hugging Face Model</span>
                 </a>
               </div>
             </div>
 
-            <!-- Paper 2 -->
+            <!-- Paper 2: ICME -->
             <div class="publication-card">
-              <div class="pub-badge">IEEE ICME (Conference)</div>
+              <div class="pub-badge">IEEE ICME (Conference 2024)</div>
               <h4 class="pub-title">Saliency Dataset and Predictive Model for Areas of Interest in VVC Perceptual Coding</h4>
               <p class="pub-authors">J. Kessler-Martín, P. Fernández-Lagos, D. García-Lucas, G. Cebrián-Márquez, B. Ríos, G. Vigueras, A. J. Díaz-Honrubia</p>
               <div class="pub-meta">
-                <span>Published: Jul 2024</span>
-                <a href="https://doi.org/10.1109/ICME57554.2024.10687868" target="_blank" class="pub-link">
+                <a href="https://doi.org/10.1109/ICME57554.2024.10687868" target="_blank" rel="noopener noreferrer" class="pub-link">
                   <span>DOI: 10.1109/ICME57554.2024.10687868</span>
                 </a>
               </div>
@@ -228,11 +362,87 @@
         </div>
       </section>
 
-      <!-- Pillar B Details: The Intelligent Utility Wing -->
+      <!-- ====================================================================
+           TIER 1: APPLIED AI & MULTIMODAL COMPUTER VISION
+           ==================================================================== -->
       <section class="section" id="pillar-b">
-        <div class="section-grid">
-          <!-- Stacking flow diagram on the left -->
-          <div class="card-wrapper">
+        <div style="text-align: center; max-width: 850px; margin: 0 auto 3.5rem auto;">
+          <h2 class="section-title" style="font-size: 2.2rem; margin-bottom: 0.75rem;">🧠 Applied AI & Computer Vision</h2>
+          <p class="section-text" style="font-size: 1.05rem;">Translating machine learning research into specialized utilities. I design my projects as robust pipelines optimized for performance and domain specialists.</p>
+        </div>
+
+        <!-- Vision AI & Local Automation Utilities -->
+        <div class="ai-tools-grid">
+          <!-- StockTaggerIA -->
+          <div class="glass-card ai-tool-card">
+            <div>
+              <div class="ai-tool-header">
+                <span class="repo-category-tag ai-vision">Gemini Vision AI</span>
+                <span class="ai-tool-lang">Go CLI</span>
+              </div>
+              <h3 class="ai-tool-title">📸 StockTaggerIA — Gemini Vision AI Auto-Tagger</h3>
+              <p class="ai-tool-desc">A high-performance Go CLI utility leveraging Google Gemini Vision multimodal AI to generate SEO-optimized titles, descriptions, and keywords for stock photography. Writes metadata directly into EXIF/IPTC/XMP headers compatible with Adobe Lightroom Classic, Unsplash, Pexels, and Pixabay.</p>
+            </div>
+            <div class="ai-tool-footer">
+              <div class="stack-badges" style="margin-bottom: 1rem;">
+                <span class="stack-badge">Golang</span>
+                <span class="stack-badge">Gemini 1.5</span>
+                <span class="stack-badge">EXIF/IPTC</span>
+              </div>
+              <a href="https://github.com/lagosproject/StockTaggerIA" target="_blank" rel="noopener noreferrer" class="repo-action-btn primary">
+                <span>GitHub Source</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- ImageLabelIA -->
+          <div class="glass-card ai-tool-card">
+            <div>
+              <div class="ai-tool-header">
+                <span class="repo-category-tag ai-vision">Local Transformers</span>
+                <span class="ai-tool-lang">Tauri / ONNX</span>
+              </div>
+              <h3 class="ai-tool-title">🏷️ ImageLabelIA — Local Zero-Cloud Tagging</h3>
+              <p class="ai-tool-desc">A privacy-first desktop asset cataloging tool utilizing Vision Transformers (ViT) and DETR to generate high-fidelity tags and zero-shot detections without uploading private photos to the cloud.</p>
+            </div>
+            <div class="ai-tool-footer">
+              <div class="stack-badges" style="margin-bottom: 1rem;">
+                <span class="stack-badge">Python</span>
+                <span class="stack-badge">ViT</span>
+                <span class="stack-badge">DETR</span>
+              </div>
+              <a href="https://github.com/lagosproject/ImageLabelIA" target="_blank" rel="noopener noreferrer" class="repo-action-btn primary">
+                <span>GitHub Source</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- FaceFusion -->
+          <div class="glass-card ai-tool-card">
+            <div>
+              <div class="ai-tool-header">
+                <span class="repo-category-tag ai-vision">Deep Embeddings</span>
+                <span class="ai-tool-lang">Docker / NAS</span>
+              </div>
+              <h3 class="ai-tool-title">👤 FaceFusion — Synology Photos NAS Deduplicator</h3>
+              <p class="ai-tool-desc">Self-hosted facial recognition container using InsightFace deep embeddings to detect and automatically merge duplicate face identities inside Synology Photos.</p>
+            </div>
+            <div class="ai-tool-footer">
+              <div class="stack-badges" style="margin-bottom: 1rem;">
+                <span class="stack-badge">InsightFace</span>
+                <span class="stack-badge">PyTorch</span>
+                <span class="stack-badge">Synology NAS</span>
+              </div>
+              <a href="https://github.com/lagosproject/FaceFusion" target="_blank" rel="noopener noreferrer" class="repo-action-btn primary">
+                <span>GitHub Source</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Audio Stacking Classifier Showcase -->
+        <div class="audio-pipeline-showcase">
+          <div class="card-wrapper" style="display: flex; justify-content: center;">
             <div class="ensemble-diagram">
               <div class="ensemble-header">
                 <span class="ensemble-title">music_stacking_pipeline.py</span>
@@ -242,93 +452,166 @@
                 </div>
               </div>
               <div class="ensemble-flow">
-                <!-- Layer 1: Input -->
                 <div class="ensemble-layer" data-step="0">
                   <div class="ensemble-node input">Audio Waveform (Mel-Spectrogram)</div>
                 </div>
                 <div class="ensemble-arrow">&darr;</div>
-                <!-- Layer 2: Feature extraction / CLAP -->
                 <div class="ensemble-layer" data-step="1">
                   <div class="ensemble-node model">CLAP Embeddings (dense)</div>
                   <div class="ensemble-node model">BPM & MFCC Features</div>
                 </div>
                 <div class="ensemble-arrow">&darr;</div>
-                <!-- Layer 3: Models -->
                 <div class="ensemble-layer" data-step="2">
                   <div class="ensemble-node model" style="border-color: rgba(0, 163, 255, 0.25);">XGBoost</div>
                   <div class="ensemble-node model" style="border-color: rgba(0, 163, 255, 0.25);">LightGBM</div>
                   <div class="ensemble-node model" style="border-color: rgba(0, 163, 255, 0.25);">RandomForest</div>
                 </div>
                 <div class="ensemble-arrow">&darr;</div>
-                <!-- Layer 4: Stacking -->
                 <div class="ensemble-layer" data-step="3">
                   <div class="ensemble-node meta">Meta-Classifier Stacking Ensemble</div>
                 </div>
                 <div class="ensemble-arrow">&darr;</div>
-                <!-- Layer 5: Output -->
                 <div class="ensemble-layer" data-step="4">
-                  <div class="ensemble-node input" style="border-color: var(--accent-green);">Predicted Genre (e.g. Bachata, Reggaeton)</div>
+                  <div class="ensemble-node input" style="border-color: var(--accent-green); color: #86efac; font-weight: 600;">Predicted Genre (e.g. Bachata, Reggaeton)</div>
                 </div>
               </div>
             </div>
           </div>
           
           <div class="section-info">
-            <h2 class="section-title">🧠 The Intelligent Utility Wing</h2>
-            <p class="section-text">
-              Translating machine learning research into specialized utilities. We frame our projects as deep pipelines optimized for performance and domain specialists.
-            </p>
-            
-            <h3 class="section-subtitle">🎵 Latin Music Genre Classification</h3>
-            <p class="section-text">
-              A comprehensive deep learning workflow leveraging **CLAP music embeddings** combined with traditional acoustic descriptors (MFCCs, BPM). Tracks are evaluated across multi-model stack configurations to classify genres (Reggaeton, Bachata, Salsa, Merengue).
-            </p>
-            
-            <h3 class="section-subtitle">📸 ImageLabelIA — Tailored for Photographers</h3>
-            <p class="section-text">
-              An AI-driven asset cataloging tool utilizing **Vision Transformers (ViT)** and **DEtection TRansformer (DETR)** to generate high-fidelity tags and zero-shot object detections, streamlining heavy photography workflows.
+            <div style="margin-bottom: 0.75rem;">
+              <span class="repo-category-tag" style="background: rgba(16, 185, 129, 0.1); border: 1px solid rgba(16, 185, 129, 0.25); color: var(--accent-green);">
+                Audio Machine Learning Pipeline
+              </span>
+            </div>
+            <h3 class="section-subtitle" style="font-size: 1.8rem; margin-bottom: 1rem;">🎵 Latin Music Genre Stacking Classifier</h3>
+            <p class="section-text" style="font-size: 1rem; line-height: 1.6; margin-bottom: 1rem;">Audio ML pipeline combining CLAP dense music embeddings with acoustic descriptors (MFCCs, BPM) through XGBoost, LightGBM, and meta-classifier stacking.</p>
+            <p class="section-text" style="font-size: 0.95rem; border-left: 2px solid var(--accent-green); padding-left: 1rem; color: var(--text-secondary); margin-bottom: 1.5rem;">
+              Stacking pre-trained CLAP audio embeddings with handcrafted acoustic features (MFCCs, rhythm tempo, spectral contrast) significantly reduces false positives in rhythmically overlapping genres (e.g., Bachata vs. Salsa).
             </p>
             
             <div class="stack-badges">
               <span class="stack-badge">PyTorch</span>
-              <span class="stack-badge">CLAP</span>
-              <span class="stack-badge">Vision Transformers</span>
-              <span class="stack-badge">DETR</span>
-              <span class="stack-badge">Scikit-learn</span>
+              <span class="stack-badge">CLAP Embeddings</span>
+              <span class="stack-badge">XGBoost</span>
+              <span class="stack-badge">LightGBM</span>
+              <span class="stack-badge">Scikit-Learn</span>
+              <span class="stack-badge">Librosa</span>
             </div>
           </div>
         </div>
       </section>
 
-      <!-- Pillar C Details: The Creative Sandbox -->
-      <section class="section" id="pillar-c">
+      <!-- ====================================================================
+           TIER 2: LAGOSPROJECT STUDIO (ANDROID & INTERACTIVE SYSTEMS)
+           ==================================================================== -->
+      <section class="section" id="studio-section" style="border-top: 1px solid rgba(255, 255, 255, 0.05); padding-top: 80px;">
+        <div style="max-width: 900px; margin: 0 auto; text-align: center; margin-bottom: 3.5rem;">
+          <h2 class="section-title" style="font-size: 2.3rem;">🚀 LagosProject Studio — Mobile & Interactive Systems</h2>
+          <p class="section-text" style="font-size: 1.05rem;">Where high-performance engineering powers native Android apps on Google Play, tactical tabletop RPG workstations, and interactive creative web tools.</p>
+        </div>
+
+        <!-- Android Apps Grid -->
+        <h3 style="font-size: 1.5rem; font-weight: 700; color: var(--accent-yellow); margin-bottom: 1.5rem; text-align: center;">📱 Native Android Studio</h3>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 2rem; margin-bottom: 4rem;">
+          <!-- Koya Launcher -->
+          <div class="glass-card" style="padding: 26px; display: flex; flex-direction: column; justify-content: space-between;">
+            <div>
+              <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 1rem;">
+                <span class="repo-category-tag android-mobile">Google Play</span>
+                <span style="font-family: var(--font-mono); font-size: 0.75rem; color: var(--text-muted);">Kotlin / Compose</span>
+              </div>
+              <h3 style="font-size: 1.35rem; font-weight: 700; margin-bottom: 0.75rem; color: var(--text-primary);">🌿 Koya Launcher — Minimalist Focus</h3>
+              <p style="font-size: 0.9rem; color: var(--text-secondary); line-height: 1.5; margin-bottom: 1.25rem;">A clean, distraction-free Android home launcher that eliminates notification noise and app grid clutter, prioritizing focus with support for a single essential widget.</p>
+            </div>
+            <div style="display: flex; gap: 0.75rem; flex-wrap: wrap;">
+              <a href="https://play.google.com/store/apps/details?id=com.lagosproject.koya" target="_blank" rel="noopener noreferrer" class="repo-action-btn playstore">
+                <svg viewBox="0 0 24 24"><path d="M3.609 1.814L13.792 12 3.61 22.186a2.02 2.02 0 01-.61-.913V2.727c.175-.37.402-.68.609-.913zm11.235 11.234l2.583 2.584-11.83 6.83 9.247-9.414zm0-2.096L5.597 1.538l11.83 6.83-2.583 2.584zm1.488 1.488l3.14-1.814c.83-.48.83-1.26 0-1.74l-3.14-1.814-1.636 1.636 1.636 1.732z"/></svg>
+                <span>Google Play</span>
+              </a>
+              <a href="https://github.com/lagosproject/koya-launcher" target="_blank" rel="noopener noreferrer" class="repo-action-btn primary">
+                <span>GitHub Source</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Licha TTS -->
+          <div class="glass-card" style="padding: 26px; display: flex; flex-direction: column; justify-content: space-between;">
+            <div>
+              <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 1rem;">
+                <span class="repo-category-tag android-mobile">Google Play</span>
+                <span style="font-family: var(--font-mono); font-size: 0.75rem; color: var(--text-muted);">WebSockets / TTS</span>
+              </div>
+              <h3 style="font-size: 1.35rem; font-weight: 700; margin-bottom: 0.75rem; color: var(--text-primary);">🎙️ Licha — Twitch Chat TTS Companion</h3>
+              <p style="font-size: 0.9rem; color: var(--text-secondary); line-height: 1.5; margin-bottom: 1.25rem;">Accessibility streamer tool connecting directly to Twitch IRC WebSockets to vocalize incoming chat messages in real time using high-fidelity local text-to-speech.</p>
+            </div>
+            <div style="display: flex; gap: 0.75rem; flex-wrap: wrap;">
+              <a href="https://play.google.com/store/apps/details?id=com.LakesCorp.TwitchChatTTS" target="_blank" rel="noopener noreferrer" class="repo-action-btn playstore">
+                <svg viewBox="0 0 24 24"><path d="M3.609 1.814L13.792 12 3.61 22.186a2.02 2.02 0 01-.61-.913V2.727c.175-.37.402-.68.609-.913zm11.235 11.234l2.583 2.584-11.83 6.83 9.247-9.414zm0-2.096L5.597 1.538l11.83 6.83-2.583 2.584zm1.488 1.488l3.14-1.814c.83-.48.83-1.26 0-1.74l-3.14-1.814-1.636 1.636 1.636 1.732z"/></svg>
+                <span>Google Play</span>
+              </a>
+              <a href="https://github.com/lagosproject/Licha" target="_blank" rel="noopener noreferrer" class="repo-action-btn primary">
+                <span>GitHub Source</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Easy Navigator -->
+          <div class="glass-card" style="padding: 26px; display: flex; flex-direction: column; justify-content: space-between;">
+            <div>
+              <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 1rem;">
+                <span class="repo-category-tag android-mobile">Google Play</span>
+                <span style="font-family: var(--font-mono); font-size: 0.75rem; color: var(--text-muted);">Privacy / Ephemeral</span>
+              </div>
+              <h3 style="font-size: 1.35rem; font-weight: 700; margin-bottom: 0.75rem; color: var(--text-primary);">🛡️ Easy Navigator — Ephemeral Privacy Browser</h3>
+              <p style="font-size: 0.9rem; color: var(--text-secondary); line-height: 1.5; margin-bottom: 1.25rem;">A strictly ephemeral web browser for Android. Leaves zero traces on exit: wipes cookies, cache, and history instantly with integrated QR code sharing.</p>
+            </div>
+            <div style="display: flex; gap: 0.75rem; flex-wrap: wrap;">
+              <a href="https://play.google.com/store/apps/details?id=appinventor.ai_grmapal2.Navegator" target="_blank" rel="noopener noreferrer" class="repo-action-btn playstore">
+                <svg viewBox="0 0 24 24"><path d="M3.609 1.814L13.792 12 3.61 22.186a2.02 2.02 0 01-.61-.913V2.727c.175-.37.402-.68.609-.913zm11.235 11.234l2.583 2.584-11.83 6.83 9.247-9.414zm0-2.096L5.597 1.538l11.83 6.83-2.583 2.584zm1.488 1.488l3.14-1.814c.83-.48.83-1.26 0-1.74l-3.14-1.814-1.636 1.636 1.636 1.732z"/></svg>
+                <span>Google Play</span>
+              </a>
+              <a href="https://github.com/lagosproject/EasyNavigator" target="_blank" rel="noopener noreferrer" class="repo-action-btn primary">
+                <span>GitHub Source</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive & Narrative Web -->
         <div class="section-grid">
           <div class="section-info">
-            <h2 class="section-title">🎨 The Creative Sandbox</h2>
+            <h3 class="section-subtitle" style="color: var(--accent-red);">🎮 Interactive Web, TTRPG & Audio Systems</h3>
             <p class="section-text" style="font-style: italic; border-left: 2px solid var(--accent-red); padding-left: 1rem; color: var(--text-secondary);">
-              "A space driven by the exploration of novel mechanics and retro aesthetics."
+              Independent workstations, narrative engines, and creative audio software.
             </p>
             
-            <h3 class="section-subtitle">🎮 Indie Retro Gaming (itch.io)</h3>
-            <p class="section-text">
-              We craft arcade mechanics and experimental interactive web narratives. Explore <strong>Internet Downloading Adventure</strong> and <strong>Will you be cheated?</strong> directly on our itch.io platform.
-            </p>
-            
-            <h3 class="section-subtitle">🎤 Vocalist-Centric Karaoke App</h3>
-            <p class="section-text">
-              An innovative Python audio setup utilizing the `sounddevice` library. Engineered specifically for singers: routes the original reference track with guide vocals to the performer's headphones, while serving the clean instrumental output to target venue speakers.
-            </p>
-
-            <div class="stack-badges">
-              <span class="stack-badge">Python</span>
-              <span class="stack-badge">Sounddevice</span>
-              <span class="stack-badge">itch.io</span>
-              <span class="stack-badge">3D Low-poly</span>
+            <h4 style="font-size: 1.2rem; font-weight: 700; color: var(--text-primary); margin-top: 1.5rem; margin-bottom: 0.5rem;">⚡ NodeBoard — Tactical TTRPG Command Console</h4>
+            <p class="section-text">High-velocity, local-first narrative and tactical workstation for tabletop RPG Game Masters. Features HP-less combat, interactive relational maps, dynamic rules engine, and real-time mobile player portal.</p>
+            <div style="margin-bottom: 1.5rem;">
+              <a href="https://github.com/lagosproject/nodeboard" target="_blank" rel="noopener noreferrer" class="btn btn-red" style="display: inline-flex; padding: 8px 16px; font-size: 0.85rem;">
+                <span>View NodeBoard on GitHub &rarr;</span>
+              </a>
             </div>
-            
-            <a href="https://lagosproject.itch.io/" target="_blank" class="btn btn-red" id="itch-sandbox-btn">
-              <span>🕹️ Play on Itch.io</span>
-            </a>
+
+            <h4 style="font-size: 1.2rem; font-weight: 700; color: var(--text-primary); margin-top: 1.5rem; margin-bottom: 0.5rem;">⏱️ Escape Room Cyberpunk Console</h4>
+            <p class="section-text">A standalone, responsive cyberpunk password authorization terminal and countdown timer for escape rooms and interactive theater. Runs 100% offline in browser.</p>
+            <div style="margin-bottom: 1.5rem; display: flex; gap: 0.75rem; flex-wrap: wrap;">
+              <a href="https://lagosproject.github.io/Password-System-for-Scape-Rooms" target="_blank" rel="noopener noreferrer" class="btn btn-yellow" style="display: inline-flex; padding: 8px 16px; font-size: 0.85rem;">
+                <span>Live Interactive Prop &rarr;</span>
+              </a>
+              <a href="https://github.com/lagosproject/Password-System-for-Scape-Rooms" target="_blank" rel="noopener noreferrer" class="btn" style="display: inline-flex; padding: 8px 16px; font-size: 0.85rem; background: rgba(255, 255, 255, 0.05); border: 1px solid var(--border-card); color: var(--text-primary);">
+                <span>GitHub Source</span>
+              </a>
+            </div>
+
+            <h4 style="font-size: 1.2rem; font-weight: 700; color: var(--text-primary); margin-top: 1.5rem; margin-bottom: 0.5rem;">🎤 SingChronized — Dual-Route AI Karaoke</h4>
+            <p class="section-text">Engineered specifically for singers: uses Demucs AI stem separation and Faster-Whisper lyrics synchronization. Routes the guide vocal track to performer headphones while serving clean backing instrumentals to target venue speakers.</p>
+            <div style="margin-bottom: 1.5rem;">
+              <a href="https://github.com/lagosproject/singchronized" target="_blank" rel="noopener noreferrer" class="btn" style="display: inline-flex; padding: 8px 16px; font-size: 0.85rem; background: rgba(255, 255, 255, 0.05); border: 1px solid var(--border-card); color: var(--text-primary);">
+                <span>View SingChronized on GitHub &rarr;</span>
+              </a>
+            </div>
           </div>
           
           <!-- Interactive 3D Voxel Assets Gallery -->
@@ -338,22 +621,22 @@
             </div>
             
             <div class="voxel-showcase">
-              <a href="https://sketchfab.com/lagosproject" target="_blank" class="voxel-card">
+              <a href="https://sketchfab.com/lagosproject" target="_blank" rel="noopener noreferrer" class="voxel-card">
                 <span class="voxel-icon">🛵</span>
                 <h4 class="voxel-name">Delivery Scooter</h4>
                 <span class="voxel-type">Voxel / Vehicle</span>
               </a>
-              <a href="https://sketchfab.com/lagosproject" target="_blank" class="voxel-card">
+              <a href="https://sketchfab.com/lagosproject" target="_blank" rel="noopener noreferrer" class="voxel-card">
                 <span class="voxel-icon">🌲</span>
                 <h4 class="voxel-name">Autumn Tree</h4>
                 <span class="voxel-type">Voxel / Prop</span>
               </a>
-              <a href="https://sketchfab.com/lagosproject" target="_blank" class="voxel-card">
+              <a href="https://sketchfab.com/lagosproject" target="_blank" rel="noopener noreferrer" class="voxel-card">
                 <span class="voxel-icon">🚥</span>
                 <h4 class="voxel-name">Retro Sign</h4>
                 <span class="voxel-type">Voxel / Asset</span>
               </a>
-              <a href="https://sketchfab.com/lagosproject" target="_blank" class="voxel-card">
+              <a href="https://sketchfab.com/lagosproject" target="_blank" rel="noopener noreferrer" class="voxel-card">
                 <span class="voxel-icon">🏎️</span>
                 <h4 class="voxel-name">Low-poly Car</h4>
                 <span class="voxel-type">3D / Vehicle</span>
@@ -361,27 +644,60 @@
             </div>
             
             <div style="font-size: 0.8rem; color: var(--text-muted); align-self: center;">
-              Browse models on <a href="https://sketchfab.com/lagosproject" target="_blank" style="color: var(--accent-yellow); text-decoration: underline;">Sketchfab</a> & <a href="https://www.cgtrader.com/designers/lagosproject" target="_blank" style="color: var(--accent-yellow); text-decoration: underline;">CGTrader</a>
+              Browse models on <a href="https://sketchfab.com/lagosproject" target="_blank" rel="noopener noreferrer" style="color: var(--accent-yellow); text-decoration: underline;">Sketchfab</a> & <a href="https://www.cgtrader.com/designers/lagosproject" target="_blank" rel="noopener noreferrer" style="color: var(--accent-yellow); text-decoration: underline;">CGTrader</a>
             </div>
           </div>
         </div>
       </section>
+
+      <!-- ====================================================================
+           TIER 3: UNIVERSAL REPOSITORY MATRIX
+           ==================================================================== -->
+      <section class="matrix-section" id="matrix-section">
+        <div class="matrix-header">
+          <h2 class="section-title" style="font-size: 2.2rem; margin-bottom: 0.75rem;">⚡ Complete Repository Matrix</h2>
+          <p class="section-text">Search, filter, and inspect all 26 authentic, authored repositories, clinical pipelines, mobile apps, and tools.</p>
+          
+          <div class="matrix-search-wrapper">
+            <svg class="matrix-search-icon" viewBox="0 0 24 24"><path d="M15.5 14h-.79l-.28-.27A6.471 6.471 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg>
+            <input type="text" id="matrix-search-input" class="matrix-search-input" placeholder="Search by keyword, language, or topic (e.g. Tauri, Kotlin, VEP, Gemini)..." autocomplete="off" />
+          </div>
+
+          <div class="matrix-filters">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="bioinformatics">Bioinformatics</button>
+            <button class="filter-btn" data-filter="ai-vision">AI & Vision</button>
+            <button class="filter-btn" data-filter="android-mobile">Android & Mobile</button>
+            <button class="filter-btn" data-filter="web-games">Web & Games</button>
+            <button class="filter-btn" data-filter="tools-utilities">Dev Tools & Utilities</button>
+          </div>
+
+          <div class="matrix-status-bar">
+            <span id="matrix-count">Loading repositories...</span>
+            <span>26 Authored Repositories</span>
+          </div>
+        </div>
+
+        <div class="matrix-grid" id="matrix-grid">
+          <!-- Dynamically populated by matrix.js -->
+        </div>
+      </section>
+
     </main>
 
     <!-- Navigation Spoke Footer -->
     <footer class="footer">
       <div class="container" style="display: flex; flex-direction: column; gap: 3rem;">
         
-        <!-- Polymath Footer columns -->
         <div class="footer-polymath">
           <!-- Col 1: Research -->
           <div class="footer-col">
             <h4 class="footer-col-title">Research</h4>
             <div class="footer-links-list">
-              <a href="https://orcid.org/0009-0006-1833-1387" target="_blank" class="footer-link-item">
+              <a href="https://orcid.org/0009-0006-1833-1387" target="_blank" rel="noopener noreferrer" class="footer-link-item">
                 🧬 ORCID Profile
               </a>
-              <a href="https://www.linkedin.com/in/pabloferlagos" target="_blank" class="footer-link-item">
+              <a href="https://www.linkedin.com/in/pabloferlagos" target="_blank" rel="noopener noreferrer" class="footer-link-item">
                 💼 LinkedIn Profile
               </a>
             </div>
@@ -391,13 +707,13 @@
           <div class="footer-col">
             <h4 class="footer-col-title">Code & Models</h4>
             <div class="footer-links-list">
-              <a href="https://github.com/lagosproject/" target="_blank" class="footer-link-item">
+              <a href="https://github.com/lagosproject/" target="_blank" rel="noopener noreferrer" class="footer-link-item">
                 💻 GitHub Repositories
               </a>
-              <a href="https://huggingface.co/lagosproject" target="_blank" class="footer-link-item">
+              <a href="https://huggingface.co/lagosproject" target="_blank" rel="noopener noreferrer" class="footer-link-item">
                 🤗 Hugging Face Models
               </a>
-              <a href="https://www.kaggle.com/g5fighter" target="_blank" class="footer-link-item">
+              <a href="https://www.kaggle.com/g5fighter" target="_blank" rel="noopener noreferrer" class="footer-link-item">
                 📊 Kaggle Data Science
               </a>
             </div>
@@ -407,13 +723,13 @@
           <div class="footer-col">
             <h4 class="footer-col-title">Creative</h4>
             <div class="footer-links-list">
-              <a href="https://lagosproject.itch.io/" target="_blank" class="footer-link-item">
+              <a href="https://lagosproject.itch.io/" target="_blank" rel="noopener noreferrer" class="footer-link-item">
                 🕹️ itch.io Arcade Games
               </a>
-              <a href="https://sketchfab.com/lagosproject" target="_blank" class="footer-link-item">
+              <a href="https://sketchfab.com/lagosproject" target="_blank" rel="noopener noreferrer" class="footer-link-item">
                 📐 Sketchfab 3D Models
               </a>
-              <a href="https://pixabay.com/es/users/lagosproject-9947812/" target="_blank" class="footer-link-item">
+              <a href="https://pixabay.com/es/users/lagosproject-9947812/" target="_blank" rel="noopener noreferrer" class="footer-link-item">
                 📸 Pixabay Photography
               </a>
             </div>
@@ -422,48 +738,48 @@
 
         <!-- Global Contact Registry -->
         <div class="footer-contact-box">
-          <span style="font-family: var(--font-heading); font-weight: 700; font-size: 1.15rem; color: var(--text-primary);">LagosProject Command Registry</span>
-          <span style="font-size: 0.95rem; color: var(--text-secondary);">For research inquiries, clinical integrations, or digital model commissioning:</span>
+          <span style="font-family: var(--font-heading); font-weight: 700; font-size: 1.15rem; color: var(--text-primary);">Command Registry</span>
+          <span style="font-size: 0.95rem; color: var(--text-secondary);">For clinical genomics integrations, AI engineering, or research collaborations:</span>
           <a href="mailto:pablofdezlagos@gmail.com" class="btn btn-blue" style="padding: 10px 20px; font-size: 0.95rem;" id="footer-contact-btn">
             <svg viewBox="0 0 24 24" style="width: 18px; height: 18px;">
               <path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/>
             </svg>
             <span>pablofdezlagos@gmail.com</span>
           </a>
-          <a href="archives.html" style="font-size: 0.85rem; color: var(--text-muted); text-decoration: underline; margin-top: 0.5rem;">
-            Access Mobile & Legacy Archives
+          <a href="legal.html" style="font-size: 0.85rem; color: var(--text-muted); text-decoration: underline; margin-top: 0.5rem;">
+            App Privacy Policies & Legal Disclosures
           </a>
         </div>
-        
-        <p class="copyright">&copy; 2026 LagosProject. All rights reserved.</p>
+
+        <!-- Footer Language Selector -->
+        <div class="footer-lang-bar">
+          <span style="opacity: 0.8;">🌐</span>
+          <a href="./" class="footer-lang-link active" hreflang="en">English</a>
+          <span style="opacity: 0.3;">·</span>
+          <a href="./es/" class="footer-lang-link " hreflang="es">Español</a>
+          <span style="opacity: 0.3;">·</span>
+          <a href="./fr/" class="footer-lang-link " hreflang="fr">Français</a>
+        </div>
+
+        <p class="copyright">© 2026 Pablo Fernández Lagos (LagosProject). Open Source.</p>
       </div>
     </footer>
 
     <!-- Typewriter Script -->
     <script>
-      const parts = [
-        { text: "Fusing ", color: "" },
-        { text: "AI and software engineering", color: "var(--accent-blue)" },
-        { text: " with the ", color: "" },
-        { text: "healthcare sector", color: "var(--accent-green)" },
-        { text: " to create open-source ", color: "" },
-        { text: "bioinformatics tools.", color: "var(--accent-yellow)" }
-      ];
+      const parts = [{"text": "Engineering high-performance ", "color": ""}, {"text": "clinical bioinformatics tools", "color": "var(--accent-blue)"}, {"text": " and research-grade ", "color": ""}, {"text": "neural network architectures.", "color": "var(--accent-green)"}];
 
       let partIndex = 0;
       let charIndex = 0;
       let isErasing = false;
       const speed = 30;
-      const delayVisible = 8000; // Hold typed text for 8 seconds
+      const delayVisible = 8000;
       const typewriterElement = document.getElementById("typewriter");
 
       function typeLoop() {
         if (!isErasing) {
-          // Typing
           if (partIndex < parts.length) {
             const part = parts[partIndex];
-            
-            // Find or create current part's element
             let el = typewriterElement.querySelector(`[data-part="${partIndex}"]`);
             if (!el) {
               el = document.createElement("span");
@@ -484,13 +800,10 @@
             }
             setTimeout(typeLoop, speed);
           } else {
-            // Finished typing all parts
             isErasing = true;
             setTimeout(typeLoop, delayVisible);
           }
         } else {
-          // Erasing
-          // Find the last span that has text
           let el = typewriterElement.querySelector(`[data-part="${partIndex - 1}"]`);
           if (el) {
             let txt = el.textContent;
@@ -498,13 +811,11 @@
               el.textContent = txt.substring(0, txt.length - 1);
               setTimeout(typeLoop, speed / 2);
             } else {
-              // Current span is empty, remove it and move to previous part
               el.remove();
               partIndex--;
               if (partIndex > 0) {
                 setTimeout(typeLoop, speed / 2);
               } else {
-                // Fully erased
                 isErasing = false;
                 partIndex = 0;
                 charIndex = 0;
@@ -512,7 +823,6 @@
               }
             }
           } else {
-            // Fully erased (fallback)
             isErasing = false;
             partIndex = 0;
             charIndex = 0;
@@ -545,10 +855,10 @@
         const baseSpacing = 52;
         const sigma = 16;
         const colors = [
-          "rgba(76, 175, 80, 0.85)",  // A - Green
-          "rgba(33, 150, 243, 0.85)", // C - Blue
-          "rgba(255, 183, 77, 0.85)", // G - Orange
-          "rgba(244, 67, 54, 0.85)"   // T - Red
+          "rgba(76, 175, 80, 0.85)",
+          "rgba(33, 150, 243, 0.85)",
+          "rgba(255, 183, 77, 0.85)",
+          "rgba(244, 67, 54, 0.85)"
         ];
         
         let offset = 0;
@@ -600,35 +910,25 @@
             let first = true;
             for (let x = 0; x <= width; x += 2) {
               let peakY = 0;
-              
               for (let i = startIdx; i <= endIdx; i++) {
                 const actualIndex = ((i % sequence.length) + sequence.length) % sequence.length;
                 const char = sequence[actualIndex];
                 const peakX = i * baseSpacing - offset + width / 2;
-                
                 const dist = x - peakX;
                 const factor = Math.exp(- (dist * dist) / (2 * sigma * sigma));
-                
                 let val = 4;
-                
                 if (actualIndex === mutantIndex) {
-                  if (n === 1 || n === 3) {
-                    val = 65;
-                  }
+                  if (n === 1 || n === 3) val = 65;
                 } else {
                   if (char === 'A' && n === 0) val = 95;
                   if (char === 'C' && n === 1) val = 95;
                   if (char === 'G' && n === 2) val = 95;
                   if (char === 'T' && n === 3) val = 95;
                 }
-                
                 peakY += val * factor;
               }
-              
               peakY += Math.sin(x * 0.08 + offset * 0.04) * 1.5 + 2;
-              
               const drawY = centerY - peakY;
-              
               if (first) {
                 ctx.moveTo(x, drawY);
                 first = false;
@@ -646,7 +946,6 @@
         function renderFrame() {
           const totalWidth = sequence.length * baseSpacing;
           offset = (offset + speed) % totalWidth;
-          
           drawPeaks();
           
           const width = canvas.width / window.devicePixelRatio;
@@ -656,7 +955,6 @@
             let peakX = idx * baseSpacing - offset + width / 2;
             while (peakX < -baseSpacing) peakX += totalWidth;
             while (peakX > width + baseSpacing) peakX -= totalWidth;
-            
             span.style.left = `${peakX}px`;
             
             const dist = Math.abs(peakX - width / 2);
@@ -700,9 +998,7 @@
           entries.forEach(entry => {
             if (entry.isIntersecting) {
               isVisible = true;
-              if (!animId) {
-                animId = requestAnimationFrame(renderFrame);
-              }
+              if (!animId) animId = requestAnimationFrame(renderFrame);
             } else {
               isVisible = false;
               if (animId) {
@@ -719,66 +1015,44 @@
       function initPipelineAnimation() {
         const flowContainer = document.querySelector(".ensemble-flow");
         if (!flowContainer) return;
-        
         const layers = flowContainer.querySelectorAll(".ensemble-layer");
         const arrows = flowContainer.querySelectorAll(".ensemble-arrow");
-        
         let currentStep = 0;
         const totalSteps = layers.length;
-        
         flowContainer.classList.add("animating");
         
         function highlightStep() {
           layers.forEach((layer, idx) => {
-            if (idx === currentStep) {
-              layer.classList.add("active");
-            } else {
-              layer.classList.remove("active");
-            }
+            if (idx === currentStep) layer.classList.add("active");
+            else layer.classList.remove("active");
           });
-          
           arrows.forEach((arrow, idx) => {
-            if (idx === currentStep) {
-              arrow.classList.add("active");
-            } else {
-              arrow.classList.remove("active");
-            }
+            if (idx === currentStep) arrow.classList.add("active");
+            else arrow.classList.remove("active");
           });
-          
           currentStep = (currentStep + 1) % totalSteps;
         }
-        
         highlightStep();
-        setInterval(highlightStep, 2500); // Cycle highlighting every 2.5 seconds
+        setInterval(highlightStep, 2500);
       }
 
       function initHeroTitleTilt() {
         const title = document.querySelector(".hero-title-3d");
         if (!title) return;
-
         window.addEventListener("mousemove", (e) => {
           const rect = title.getBoundingClientRect();
           const titleCenterX = rect.left + rect.width / 2;
           const titleCenterY = rect.top + rect.height / 2;
-
           const deltaX = e.clientX - titleCenterX;
           const deltaY = e.clientY - titleCenterY;
-
-          const maxRotationX = 20; // max degrees pitch
-          const maxRotationY = 25; // max degrees yaw
-
+          const maxRotationX = 18;
+          const maxRotationY = 22;
           const rangeX = window.innerWidth / 2;
           const rangeY = window.innerHeight / 2;
-
           const percentX = Math.max(-1, Math.min(1, deltaX / rangeX));
           const percentY = Math.max(-1, Math.min(1, deltaY / rangeY));
-
-          const rotateY = percentX * maxRotationY;
-          const rotateX = -percentY * maxRotationX; // Negative so it tilts towards cursor vertically
-
-          title.style.transform = `rotateX(${rotateX}deg) rotateY(${rotateY}deg)`;
+          title.style.transform = `rotateX(${-percentY * maxRotationX}deg) rotateY(${percentX * maxRotationY}deg)`;
         });
-
         window.addEventListener("mouseleave", () => {
           title.style.transform = "rotateX(0deg) rotateY(0deg)";
         });
