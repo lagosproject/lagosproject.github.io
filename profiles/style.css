@@ -66,16 +66,13 @@
   font-size: 1.8rem;
   font-weight: 800;
   margin-bottom: 0.25rem;
-  background: var(--accent-blue-gradient);
-  -webkit-background-clip: text;
-  background-clip: text;
-  -webkit-text-fill-color: transparent;
+  color: var(--brand-ivory);
 }
 
 .profile-handle {
   font-family: var(--font-mono);
   font-size: 1rem;
-  color: var(--accent-green);
+  color: var(--brand-sand);
   margin-bottom: 1.25rem;
   font-weight: 500;
 }

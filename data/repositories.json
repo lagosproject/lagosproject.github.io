@@ -141,7 +141,7 @@
       "Gemini Vision AI",
       "ExifTool"
     ],
-    "stars": 0,
+    "stars": 1,
     "topics": [
       "ai-vision",
       "stock-photography",
@@ -237,7 +237,7 @@
       "Jetpack Compose",
       "Android SDK"
     ],
-    "stars": 0,
+    "stars": 1,
     "topics": [
       "android",
       "launcher",
@@ -268,7 +268,7 @@
       "MediaCodec",
       "Android"
     ],
-    "stars": 0,
+    "stars": 1,
     "topics": [
       "android",
       "automation",
@@ -551,7 +551,7 @@
       "Tauri",
       "Python"
     ],
-    "stars": 2,
+    "stars": 3,
     "topics": [
       "karaoke",
       "demucs",
@@ -796,6 +796,245 @@
       "en": "Source code and assets of the official LagosProject digital laboratory and showcase website.",
       "es": "Código fuente y recursos del laboratorio digital y sitio web oficial de LagosProject.",
       "fr": "Code source et ressources du laboratoire numérique et site officiel de LagosProject."
+    }
+  },
+  {
+    "id": "chordslots",
+    "name": "chordslots",
+    "title": "ChordSlots",
+    "category": "web-games",
+    "featured": true,
+    "language": "C++",
+    "frameworks": [
+      "JUCE",
+      "VST3",
+      "MIDI"
+    ],
+    "stars": 0,
+    "topics": [
+      "audio-plugin",
+      "chord-progression",
+      "generative-music",
+      "juce",
+      "midi",
+      "music-production",
+      "music-theory",
+      "vst3"
+    ],
+    "github": "https://github.com/lagosproject/chordslots",
+    "liveDemo": "https://lagosproject.github.io/chordslots/",
+    "playStore": "",
+    "paperUrl": "",
+    "desc": {
+      "en": "Generate MIDI chord progressions, harmonize melodies and export editable MIDI with this Windows VST3 plugin.",
+      "es": "Genera progresiones de acordes MIDI, armoniza melodías y exporta MIDI editable con este plugin VST3 para Windows.",
+      "fr": "Générez des suites d’accords MIDI, harmonisez des mélodies et exportez du MIDI modifiable avec ce plug-in VST3 pour Windows."
+    }
+  },
+  {
+    "id": "Asterisc",
+    "name": "Asterisc",
+    "title": "Asterisc",
+    "category": "tools-utilities",
+    "featured": false,
+    "language": "Python",
+    "frameworks": [],
+    "stars": 0,
+    "topics": [],
+    "github": "https://github.com/lagosproject/Asterisc",
+    "liveDemo": "",
+    "playStore": "",
+    "paperUrl": "",
+    "desc": {
+      "en": "Archived Discord bot for music, tickets and server management.",
+      "es": "Bot archivado de Discord para música, tickets y gestión de servidores.",
+      "fr": "Bot Discord archivé pour la musique, les tickets et la gestion des serveurs."
+    }
+  },
+  {
+    "id": "EyeSleep",
+    "name": "EyeSleep",
+    "title": "EyeSleep",
+    "category": "tools-utilities",
+    "featured": false,
+    "language": "C++",
+    "frameworks": [
+      "SDL2"
+    ],
+    "stars": 0,
+    "topics": [
+      "break-timer",
+      "cpp",
+      "desktop-app",
+      "eye-care",
+      "health-utility",
+      "sdl2",
+      "win32-api",
+      "windows"
+    ],
+    "github": "https://github.com/lagosproject/EyeSleep",
+    "liveDemo": "",
+    "playStore": "",
+    "paperUrl": "",
+    "desc": {
+      "en": "Desktop timer with audio reminders for screen breaks.",
+      "es": "Temporizador de escritorio con avisos sonoros para hacer pausas de pantalla.",
+      "fr": "Minuteur de bureau avec rappels sonores pour faire des pauses loin de l’écran."
+    }
+  },
+  {
+    "id": "InternetDownloadingAdventure",
+    "name": "InternetDownloadingAdventure",
+    "title": "Internet Downloading Adventure",
+    "category": "web-games",
+    "featured": false,
+    "language": "Processing",
+    "frameworks": [
+      "Processing"
+    ],
+    "stars": 0,
+    "topics": [
+      "game",
+      "itch-io",
+      "java",
+      "processing",
+      "puzzle-game",
+      "retro-gaming"
+    ],
+    "github": "https://github.com/lagosproject/InternetDownloadingAdventure",
+    "liveDemo": "",
+    "playStore": "",
+    "paperUrl": "",
+    "desc": {
+      "en": "Satirical puzzle game set on a retro desktop.",
+      "es": "Juego satírico de puzles ambientado en un escritorio retro.",
+      "fr": "Jeu satirique d’énigmes dans un bureau rétro."
+    }
+  },
+  {
+    "id": "LatinMusicClassifier",
+    "name": "LatinMusicClassifier",
+    "title": "Latin Music Classifier",
+    "category": "ai-vision",
+    "featured": false,
+    "language": "Jupyter Notebook",
+    "frameworks": [
+      "CLAP",
+      "PyTorch"
+    ],
+    "stars": 0,
+    "topics": [
+      "audio-classification",
+      "clap-embeddings",
+      "ensemble-learning",
+      "latin-music",
+      "machine-learning",
+      "music-genre-classification",
+      "pytorch",
+      "spotify",
+      "yt-dlp"
+    ],
+    "github": "https://github.com/lagosproject/LatinMusicClassifier",
+    "liveDemo": "",
+    "playStore": "",
+    "paperUrl": "",
+    "desc": {
+      "en": "Latin music genre classification using CLAP embeddings and ensemble learning.",
+      "es": "Clasificación de géneros de música latina con embeddings de CLAP y modelos combinados.",
+      "fr": "Classification des genres de musique latine avec des représentations CLAP et un ensemble de modèles."
+    }
+  },
+  {
+    "id": "MusicCore",
+    "name": "MusicCore",
+    "title": "MusicCore",
+    "category": "tools-utilities",
+    "featured": false,
+    "language": "Python",
+    "frameworks": [
+      "Spotify Web API"
+    ],
+    "stars": 0,
+    "topics": [
+      "audio-preview",
+      "music",
+      "playlist-management",
+      "python",
+      "spotify",
+      "spotify-api",
+      "spotipy"
+    ],
+    "github": "https://github.com/lagosproject/MusicCore",
+    "liveDemo": "",
+    "playStore": "",
+    "paperUrl": "",
+    "desc": {
+      "en": "Python toolkit for managing Spotify playlists and finding audio previews.",
+      "es": "Biblioteca de Python para gestionar listas de Spotify y localizar previsualizaciones de audio.",
+      "fr": "Bibliothèque Python pour gérer les playlists Spotify et retrouver les extraits audio."
+    }
+  },
+  {
+    "id": "MusicManager",
+    "name": "MusicManager",
+    "title": "MusicManager",
+    "category": "tools-utilities",
+    "featured": false,
+    "language": "Python",
+    "frameworks": [
+      "Streamlit",
+      "MusicCore"
+    ],
+    "stars": 0,
+    "topics": [
+      "deduplication",
+      "music-tools",
+      "musiccore",
+      "playlist-manager",
+      "python",
+      "spotify",
+      "streamlit"
+    ],
+    "github": "https://github.com/lagosproject/MusicManager",
+    "liveDemo": "",
+    "playStore": "",
+    "paperUrl": "",
+    "desc": {
+      "en": "Merge and deduplicate Spotify playlists and sort them by genre.",
+      "es": "Combina listas de Spotify, elimina duplicados y ordénalas por género.",
+      "fr": "Fusionnez les playlists Spotify, supprimez les doublons et triez-les par genre."
+    }
+  },
+  {
+    "id": "Notes",
+    "name": "Notes",
+    "title": "Notes",
+    "category": "android-mobile",
+    "featured": false,
+    "language": "Dart",
+    "frameworks": [
+      "Flutter",
+      "Firebase"
+    ],
+    "stars": 0,
+    "topics": [
+      "clean-architecture",
+      "cloud-functions",
+      "dart",
+      "firebase",
+      "firestore",
+      "flutter",
+      "mobile-app",
+      "serverless"
+    ],
+    "github": "https://github.com/lagosproject/Notes",
+    "liveDemo": "",
+    "playStore": "",
+    "paperUrl": "",
+    "desc": {
+      "en": "Note-taking app built with Flutter and Firebase.",
+      "es": "Aplicación de notas con Flutter y Firebase.",
+      "fr": "Application de prise de notes avec Flutter et Firebase."
     }
   }
 ]

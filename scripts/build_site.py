@@ -99,6 +99,7 @@ SCHEMA_GRAPH = {
 
 def render_page(lang):
     t = TRANSLATIONS[lang]
+    chordslots = next(repo for repo in REPOSITORIES if repo["id"] == "chordslots")
     is_root = (lang == 'en')
     base_prefix = "" if is_root else "../"
     canonical_url = "https://lagosproject.github.io/" if is_root else f"https://lagosproject.github.io/{lang}/"
@@ -133,16 +134,22 @@ def render_page(lang):
     <meta property="og:url" content="{canonical_url}" />
     <meta property="og:title" content="{t['meta_title']}" />
     <meta property="og:description" content="{t['meta_desc']}" />
-    <meta property="og:image" content="https://lagosproject.github.io/img/profile-avatar.jpg" />
+    <meta property="og:image" content="https://lagosproject.github.io/img/lagos-project-social.png" />
+    <meta property="og:image:width" content="1920" />
+    <meta property="og:image:height" content="1080" />
+    <meta property="og:image:alt" content="Lagos Project" />
     
     <!-- Twitter / X Cards -->
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:url" content="{canonical_url}" />
     <meta name="twitter:title" content="{t['meta_title']}" />
     <meta name="twitter:description" content="{t['meta_desc']}" />
-    <meta name="twitter:image" content="https://lagosproject.github.io/img/profile-avatar.jpg" />
+    <meta name="twitter:image" content="https://lagosproject.github.io/img/lagos-project-social.png" />
 
-    <link rel="shortcut icon" type="image/x-icon" href="{base_prefix}favicon.ico" />
+    <link rel="icon" href="{base_prefix}favicon.ico" sizes="16x16 32x32 48x48" />
+    <link rel="icon" type="image/svg+xml" sizes="any" href="{base_prefix}img/lagos-project-simbolo-monocolor-invertido.svg" media="(prefers-color-scheme: light)" />
+    <link rel="icon" type="image/svg+xml" sizes="any" href="{base_prefix}img/lagos-project-simbolo-monocolor.svg" media="(prefers-color-scheme: dark)" />
+    <link rel="apple-touch-icon" href="{base_prefix}img/lagos-project-perfil.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="preload" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@500;700;800&family=Fira+Code:wght@400;500&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'" />
@@ -160,14 +167,11 @@ def render_page(lang):
   </head>
   <body>
     <!-- Header / Navigation -->
-    <header class="header">
+    <header class="header home-header">
       <div class="container header-container">
         <a href="#" class="logo" id="nav-logo">
-          <picture>
-            <source srcset="{base_prefix}img/logo.webp" type="image/webp" />
-            <img class="logo-img" src="{base_prefix}img/logo.png" alt="LagosProject Logo" width="32" height="32" decoding="async" />
-          </picture>
-          <span class="logo-text">LagosProject</span>
+          <img class="logo-img" src="{base_prefix}img/lagos-project-simbolo.svg" alt="" width="32" height="40" decoding="async" />
+          <span class="logo-text">Lagos Project</span>
         </a>
         <nav class="nav-links">
           <a href="#pillar-a" class="nav-link" id="nav-bio">
@@ -219,9 +223,9 @@ def render_page(lang):
     <main class="container">
       
       <!-- Hero Section -->
-      <section class="hero" id="hero-section" style="padding-top: 150px; text-align: center;">
+      <section class="hero" id="hero-section" style="text-align: center;">
         <div class="hero-title-container" style="height: auto; margin-bottom: 0.5rem;">
-          <h1 class="hero-title-3d" style="font-size: 3.5rem; letter-spacing: -1.5px; margin: 0;">{t['hero_name']}</h1>
+          <h1 class="hero-title-3d" style="letter-spacing: -1.5px; margin: 0;">{t['hero_name']}</h1>
         </div>
         <div style="margin-bottom: 2rem;">
           <span style="display: inline-block; font-family: var(--font-mono); font-size: 0.95rem; color: var(--accent-blue); background: rgba(0, 163, 255, 0.08); border: 1px solid rgba(0, 163, 255, 0.25); padding: 6px 18px; border-radius: 20px; letter-spacing: 0.5px;">
@@ -619,6 +623,14 @@ def render_page(lang):
               </a>
             </div>
 
+            <h4 style="font-size: 1.2rem; font-weight: 700; color: var(--text-primary); margin-top: 1.5rem; margin-bottom: 0.5rem;">{chordslots['title']}</h4>
+            <p class="section-text">{chordslots['desc'][lang]}</p>
+            <div style="margin-bottom: 1.5rem;">
+              <a href="{chordslots['liveDemo']}" class="btn btn-blue" style="display: inline-flex; padding: 8px 16px; font-size: 0.85rem;">
+                <span>{t['chordslots_link']}</span>
+              </a>
+            </div>
+
             <h4 style="font-size: 1.2rem; font-weight: 700; color: var(--text-primary); margin-top: 1.5rem; margin-bottom: 0.5rem;">{t['singchronized_title']}</h4>
             <p class="section-text">{t['singchronized_desc']}</p>
             <div style="margin-bottom: 1.5rem;">
@@ -670,7 +682,7 @@ def render_page(lang):
       <section class="matrix-section" id="matrix-section">
         <div class="matrix-header">
           <h2 class="section-title" style="font-size: 2.2rem; margin-bottom: 0.75rem;">{t['matrix_heading']}</h2>
-          <p class="section-text">{t['matrix_sub']}</p>
+          <p class="section-text">{t['matrix_sub'].format(count=len(REPOSITORIES))}</p>
           
           <div class="matrix-search-wrapper">
             <svg class="matrix-search-icon" viewBox="0 0 24 24"><path d="M15.5 14h-.79l-.28-.27A6.471 6.471 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg>
@@ -688,7 +700,7 @@ def render_page(lang):
 
           <div class="matrix-status-bar">
             <span id="matrix-count">Loading repositories...</span>
-            <span>26 Authored Repositories</span>
+            <span>{t['matrix_total'].format(count=len(REPOSITORIES))}</span>
           </div>
         </div>
 

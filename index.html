@@ -21,16 +21,22 @@
     <meta property="og:url" content="https://lagosproject.github.io/" />
     <meta property="og:title" content="Pablo Fernández Lagos | Computer Engineer · M.Sc. AI · M.Sc. Bioinformatics" />
     <meta property="og:description" content="Official laboratory & research hub of Pablo Fernández Lagos (LagosProject). Computer Engineer with Dual Master's in AI and Bioinformatics. Discover open-source clinical sequencing software, VVC neural video coding research, and native mobile apps." />
-    <meta property="og:image" content="https://lagosproject.github.io/img/profile-avatar.jpg" />
+    <meta property="og:image" content="https://lagosproject.github.io/img/lagos-project-social.png" />
+    <meta property="og:image:width" content="1920" />
+    <meta property="og:image:height" content="1080" />
+    <meta property="og:image:alt" content="Lagos Project" />
     
     <!-- Twitter / X Cards -->
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:url" content="https://lagosproject.github.io/" />
     <meta name="twitter:title" content="Pablo Fernández Lagos | Computer Engineer · M.Sc. AI · M.Sc. Bioinformatics" />
     <meta name="twitter:description" content="Official laboratory & research hub of Pablo Fernández Lagos (LagosProject). Computer Engineer with Dual Master's in AI and Bioinformatics. Discover open-source clinical sequencing software, VVC neural video coding research, and native mobile apps." />
-    <meta name="twitter:image" content="https://lagosproject.github.io/img/profile-avatar.jpg" />
+    <meta name="twitter:image" content="https://lagosproject.github.io/img/lagos-project-social.png" />
 
-    <link rel="shortcut icon" type="image/x-icon" href="favicon.ico" />
+    <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48" />
+    <link rel="icon" type="image/svg+xml" sizes="any" href="img/lagos-project-simbolo-monocolor-invertido.svg" media="(prefers-color-scheme: light)" />
+    <link rel="icon" type="image/svg+xml" sizes="any" href="img/lagos-project-simbolo-monocolor.svg" media="(prefers-color-scheme: dark)" />
+    <link rel="apple-touch-icon" href="img/lagos-project-perfil.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="preload" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@500;700;800&family=Fira+Code:wght@400;500&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'" />
@@ -146,14 +152,11 @@
   </head>
   <body>
     <!-- Header / Navigation -->
-    <header class="header">
+    <header class="header home-header">
       <div class="container header-container">
         <a href="#" class="logo" id="nav-logo">
-          <picture>
-            <source srcset="img/logo.webp" type="image/webp" />
-            <img class="logo-img" src="img/logo.png" alt="LagosProject Logo" width="32" height="32" decoding="async" />
-          </picture>
-          <span class="logo-text">LagosProject</span>
+          <img class="logo-img" src="img/lagos-project-simbolo.svg" alt="" width="32" height="40" decoding="async" />
+          <span class="logo-text">Lagos Project</span>
         </a>
         <nav class="nav-links">
           <a href="#pillar-a" class="nav-link" id="nav-bio">
@@ -205,9 +208,9 @@
     <main class="container">
       
       <!-- Hero Section -->
-      <section class="hero" id="hero-section" style="padding-top: 150px; text-align: center;">
+      <section class="hero" id="hero-section" style="text-align: center;">
         <div class="hero-title-container" style="height: auto; margin-bottom: 0.5rem;">
-          <h1 class="hero-title-3d" style="font-size: 3.5rem; letter-spacing: -1.5px; margin: 0;">Pablo Fernández Lagos</h1>
+          <h1 class="hero-title-3d" style="letter-spacing: -1.5px; margin: 0;">Pablo Fernández Lagos</h1>
         </div>
         <div style="margin-bottom: 2rem;">
           <span style="display: inline-block; font-family: var(--font-mono); font-size: 0.95rem; color: var(--accent-blue); background: rgba(0, 163, 255, 0.08); border: 1px solid rgba(0, 163, 255, 0.25); padding: 6px 18px; border-radius: 20px; letter-spacing: 0.5px;">
@@ -605,6 +608,14 @@
               </a>
             </div>
 
+            <h4 style="font-size: 1.2rem; font-weight: 700; color: var(--text-primary); margin-top: 1.5rem; margin-bottom: 0.5rem;">ChordSlots</h4>
+            <p class="section-text">Generate MIDI chord progressions, harmonize melodies and export editable MIDI with this Windows VST3 plugin.</p>
+            <div style="margin-bottom: 1.5rem;">
+              <a href="https://lagosproject.github.io/chordslots/" class="btn btn-blue" style="display: inline-flex; padding: 8px 16px; font-size: 0.85rem;">
+                <span>Open ChordSlots website</span>
+              </a>
+            </div>
+
             <h4 style="font-size: 1.2rem; font-weight: 700; color: var(--text-primary); margin-top: 1.5rem; margin-bottom: 0.5rem;">🎤 SingChronized — Dual-Route AI Karaoke</h4>
             <p class="section-text">Engineered specifically for singers: uses Demucs AI stem separation and Faster-Whisper lyrics synchronization. Routes the guide vocal track to performer headphones while serving clean backing instrumentals to target venue speakers.</p>
             <div style="margin-bottom: 1.5rem;">
@@ -656,7 +667,7 @@
       <section class="matrix-section" id="matrix-section">
         <div class="matrix-header">
           <h2 class="section-title" style="font-size: 2.2rem; margin-bottom: 0.75rem;">⚡ Complete Repository Matrix</h2>
-          <p class="section-text">Search, filter, and inspect all 26 authentic, authored repositories, clinical pipelines, mobile apps, and tools.</p>
+          <p class="section-text">Search, filter, and inspect all 34 authentic, authored repositories, clinical pipelines, mobile apps, and tools.</p>
           
           <div class="matrix-search-wrapper">
             <svg class="matrix-search-icon" viewBox="0 0 24 24"><path d="M15.5 14h-.79l-.28-.27A6.471 6.471 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg>
@@ -674,7 +685,7 @@
 
           <div class="matrix-status-bar">
             <span id="matrix-count">Loading repositories...</span>
-            <span>26 Authored Repositories</span>
+            <span>34 authored repositories</span>
           </div>
         </div>
 

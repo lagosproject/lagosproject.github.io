@@ -79,7 +79,8 @@ REPOS_META = [
             "en": "A Perceptual Algorithm for Versatile video Encoding using Neural networks (Elsevier EAAI 2025). AI visual saliency & Delta-QP generation for VVC/H.266.",
             "es": "Algoritmo perceptivo para codificación de vídeo versátil mediante redes neuronales (Elsevier EAAI 2025). Saliencia visual con IA y modulación Delta-QP para VVC/H.266.",
             "fr": "Algorithme perceptuel pour le codage vidéo polyvalent utilisant des réseaux neuronaux (Elsevier EAAI 2025). Saillance visuelle IA et modulation Delta-QP pour VVC/H.266."
-        }
+        },
+        "hfModel": "https://huggingface.co/lagosproject/paven",
     },
     {
         "id": "StockTaggerIA",
@@ -89,7 +90,7 @@ REPOS_META = [
         "featured": True,
         "language": "Go",
         "frameworks": ["Golang", "Gemini Vision AI", "ExifTool"],
-        "stars": 0,
+        "stars": 1,
         "topics": ["ai-vision", "stock-photography", "gemini-api", "lightroom-classic", "iptc", "xmp", "exif", "seo-optimization"],
         "github": "https://github.com/lagosproject/StockTaggerIA",
         "liveDemo": "",
@@ -149,7 +150,7 @@ REPOS_META = [
         "featured": True,
         "language": "Kotlin",
         "frameworks": ["Jetpack Compose", "Android SDK"],
-        "stars": 0,
+        "stars": 1,
         "topics": ["android", "launcher", "minimalist", "focus", "kotlin", "jetpack-compose"],
         "github": "https://github.com/lagosproject/koya-launcher",
         "liveDemo": "",
@@ -169,7 +170,7 @@ REPOS_META = [
         "featured": False,
         "language": "Kotlin",
         "frameworks": ["Jetpack Compose", "MediaCodec", "Android"],
-        "stars": 0,
+        "stars": 1,
         "topics": ["android", "automation", "bereal", "instagram-reels", "mediacodec", "video-generator", "reels"],
         "github": "https://github.com/lagosproject/BeRealRecap",
         "liveDemo": "",
@@ -349,7 +350,7 @@ REPOS_META = [
         "featured": True,
         "language": "JavaScript",
         "frameworks": ["Demucs", "Whisper", "React", "Tauri", "Python"],
-        "stars": 2,
+        "stars": 3,
         "topics": ["karaoke", "demucs", "whisper", "audio-separation", "tauri", "fastapi", "react"],
         "github": "https://github.com/lagosproject/singchronized",
         "liveDemo": "",
@@ -482,126 +483,6 @@ REPOS_META = [
         }
     },
     {
-        "id": "genomic-variants-etl",
-        "name": "genomic-variants-etl",
-        "title": "Genomic Variants ETL Pipeline",
-        "category": "bioinformatics",
-        "featured": False,
-        "language": "Python",
-        "frameworks": ["Python", "Pandas", "ClinVar", "CIViC"],
-        "stars": 0,
-        "topics": ["bioinformatics", "clinvar", "civic", "etl-pipeline", "genomic-data"],
-        "github": "https://github.com/lagosproject/genomic-variants-etl",
-        "liveDemo": "",
-        "playStore": "",
-        "paperUrl": "",
-        "desc": {
-            "en": "Automated ETL pipelines extracting, transforming, and loading genomic clinical variant data from ClinVar and CIViC public databases.",
-            "es": "Pipelines ETL automatizados para extraer, transformar y cargar datos de variantes genómicas clínicas de ClinVar y CIViC.",
-            "fr": "Pipelines ETL automatisés pour extraire, transformer et charger des données de variants génomiques cliniques depuis ClinVar et CIViC."
-        }
-    },
-    {
-        "id": "tracy",
-        "name": "tracy",
-        "title": "Tracy Sanger Assembler",
-        "category": "bioinformatics",
-        "featured": False,
-        "language": "C++",
-        "frameworks": ["C++", "Bioconda"],
-        "stars": 0,
-        "topics": ["bioinformatics", "sanger-sequencing", "basecalling", "deconvolution", "chromatogram"],
-        "github": "https://github.com/lagosproject/tracy",
-        "liveDemo": "https://www.gear-genomics.com/",
-        "playStore": "",
-        "paperUrl": "",
-        "desc": {
-            "en": "High-speed C++ engine for basecalling, alignment, assembly, and deconvolution of Sanger Chromatogram trace files.",
-            "es": "Motor en C++ de alto rendimiento para basecalling, alineamiento, ensamblaje y deconvolución de archivos de trazas Sanger.",
-            "fr": "Moteur C++ haute performance pour l'alignement, l'assemblage et la déconvolution des fichiers de chromatogrammes Sanger."
-        }
-    },
-    {
-        "id": "decont",
-        "name": "decont",
-        "title": "Decont RNA Pipeline",
-        "category": "bioinformatics",
-        "featured": False,
-        "language": "Shell",
-        "frameworks": ["Bash", "Bioinformatics CLI"],
-        "stars": 0,
-        "topics": ["bioinformatics", "small-rna", "sequencing", "decontamination"],
-        "github": "https://github.com/lagosproject/decont",
-        "liveDemo": "",
-        "playStore": "",
-        "paperUrl": "",
-        "desc": {
-            "en": "Bioinformatics pipeline for decontamination of small-RNA sequencing samples from murine models.",
-            "es": "Pipeline bioinformático para la descontaminación de muestras de secuenciación de micro-ARN en modelos de ratón.",
-            "fr": "Pipeline bioinformatique pour la décontamination d'échantillons de séquençage de petits ARN chez la souris."
-        }
-    },
-    {
-        "id": "armbian.github.io",
-        "name": "armbian.github.io",
-        "title": "Armbian Automation Backbone",
-        "category": "tools-utilities",
-        "featured": False,
-        "language": "Python",
-        "frameworks": ["CI/CD", "Python"],
-        "stars": 0,
-        "topics": ["armbian", "ci-cd", "automation", "linux"],
-        "github": "https://github.com/lagosproject/armbian.github.io",
-        "liveDemo": "https://github.armbian.com/",
-        "playStore": "",
-        "paperUrl": "",
-        "desc": {
-            "en": "Central automation, CI/CD orchestration, and metadata backbone powering public services for the Armbian Linux project.",
-            "es": "Automatización central y orquestación CI/CD que gestiona los servicios públicos y metadatos de la distribución Armbian.",
-            "fr": "Infrastructure centrale d'automatisation et d'orchestration CI/CD alimentant les services publics du projet Armbian Linux."
-        }
-    },
-    {
-        "id": "build",
-        "name": "build",
-        "title": "Armbian Build Framework",
-        "category": "tools-utilities",
-        "featured": False,
-        "language": "Shell",
-        "frameworks": ["Bash", "Linux Toolchain"],
-        "stars": 0,
-        "topics": ["armbian", "arm64", "linux-kernel", "u-boot", "os-compilation"],
-        "github": "https://github.com/lagosproject/build",
-        "liveDemo": "https://www.armbian.com",
-        "playStore": "",
-        "paperUrl": "",
-        "desc": {
-            "en": "Official build framework for Armbian Linux: toolchain and scripts to compile custom OS images for ARM and ARM64 single-board computers.",
-            "es": "Framework oficial de compilación para Armbian Linux: scripts para compilar imágenes personalizadas en ordenadores monoplaca ARM/ARM64.",
-            "fr": "Framework officiel de compilation pour Armbian Linux : chaîne d'outils et scripts pour compiler des images OS pour ordinateurs monocartes ARM/ARM64."
-        }
-    },
-    {
-        "id": "hashtagable",
-        "name": "hashtagable",
-        "title": "Hashtagable Flutter Widget",
-        "category": "tools-utilities",
-        "featured": False,
-        "language": "Dart",
-        "frameworks": ["Flutter", "Pub.dev"],
-        "stars": 0,
-        "topics": ["flutter", "dart", "hashtag", "ui-widgets"],
-        "github": "https://github.com/lagosproject/hashtagable",
-        "liveDemo": "https://pub.dev/packages/hashtagable",
-        "playStore": "",
-        "paperUrl": "",
-        "desc": {
-            "en": "Flutter package providing customizable widgets and decorator functions to style and detect hashtags in text streams.",
-            "es": "Paquete de Flutter que proporciona widgets y funciones para dar estilo y detectar hashtags interactivos en texto.",
-            "fr": "Package Flutter fournissant des widgets et des fonctions pour détecter et formater les hashtags dans des flux de texte."
-        }
-    },
-    {
         "id": "lagosproject",
         "name": "lagosproject",
         "title": "GitHub Profile System",
@@ -619,6 +500,186 @@ REPOS_META = [
             "en": "Personal GitHub profile configuration repository showcasing bio, tech stack, and contribution stats for Pablo Fernández Lagos.",
             "es": "Repositorio de perfil de GitHub con biografía, tecnologías utilizadas y estadísticas de contribución de Pablo Fernández Lagos.",
             "fr": "Dépôt de profil GitHub personnel présentant la biographie, la pile technique et les statistiques de Pablo Fernández Lagos."
+        }
+    },
+    {
+        "id": "lagosproject.github.io",
+        "name": "lagosproject.github.io",
+        "title": "LagosProject Digital Laboratory",
+        "category": "tools-utilities",
+        "featured": False,
+        "language": "HTML",
+        "frameworks": ["HTML5", "CSS3", "JavaScript"],
+        "stars": 0,
+        "topics": ["portfolio", "github-pages", "seo", "bioinformatics", "static-site"],
+        "github": "https://github.com/lagosproject/lagosproject.github.io",
+        "liveDemo": "https://lagosproject.github.io",
+        "playStore": "",
+        "paperUrl": "",
+        "desc": {
+            "en": "Source code and assets of the official LagosProject digital laboratory and showcase website.",
+            "es": "Código fuente y recursos del laboratorio digital y sitio web oficial de LagosProject.",
+            "fr": "Code source et ressources du laboratoire numérique et site officiel de LagosProject."
+        }
+    },
+    {
+        "id": "chordslots",
+        "name": "chordslots",
+        "title": "ChordSlots",
+        "category": "web-games",
+        "featured": True,
+        "language": "C++",
+        "frameworks": ["JUCE", "VST3", "MIDI"],
+        "stars": 0,
+        "topics": ["audio-plugin", "chord-progression", "generative-music", "juce", "midi", "music-production", "music-theory", "vst3"],
+        "github": "https://github.com/lagosproject/chordslots",
+        "liveDemo": "https://lagosproject.github.io/chordslots/",
+        "playStore": "",
+        "paperUrl": "",
+        "desc": {
+            "en": "Generate MIDI chord progressions, harmonize melodies and export editable MIDI with this Windows VST3 plugin.",
+            "es": "Genera progresiones de acordes MIDI, armoniza melodías y exporta MIDI editable con este plugin VST3 para Windows.",
+            "fr": "Générez des suites d’accords MIDI, harmonisez des mélodies et exportez du MIDI modifiable avec ce plug-in VST3 pour Windows."
+        }
+    },
+    {
+        "id": "Asterisc",
+        "name": "Asterisc",
+        "title": "Asterisc",
+        "category": "tools-utilities",
+        "featured": False,
+        "language": "Python",
+        "frameworks": [],
+        "stars": 0,
+        "topics": [],
+        "github": "https://github.com/lagosproject/Asterisc",
+        "liveDemo": "",
+        "playStore": "",
+        "paperUrl": "",
+        "desc": {
+            "en": "Archived Discord bot for music, tickets and server management.",
+            "es": "Bot archivado de Discord para música, tickets y gestión de servidores.",
+            "fr": "Bot Discord archivé pour la musique, les tickets et la gestion des serveurs."
+        }
+    },
+    {
+        "id": "EyeSleep",
+        "name": "EyeSleep",
+        "title": "EyeSleep",
+        "category": "tools-utilities",
+        "featured": False,
+        "language": "C++",
+        "frameworks": ["SDL2"],
+        "stars": 0,
+        "topics": ["break-timer", "cpp", "desktop-app", "eye-care", "health-utility", "sdl2", "win32-api", "windows"],
+        "github": "https://github.com/lagosproject/EyeSleep",
+        "liveDemo": "",
+        "playStore": "",
+        "paperUrl": "",
+        "desc": {
+            "en": "Desktop timer with audio reminders for screen breaks.",
+            "es": "Temporizador de escritorio con avisos sonoros para hacer pausas de pantalla.",
+            "fr": "Minuteur de bureau avec rappels sonores pour faire des pauses loin de l’écran."
+        }
+    },
+    {
+        "id": "InternetDownloadingAdventure",
+        "name": "InternetDownloadingAdventure",
+        "title": "Internet Downloading Adventure",
+        "category": "web-games",
+        "featured": False,
+        "language": "Processing",
+        "frameworks": ["Processing"],
+        "stars": 0,
+        "topics": ["game", "itch-io", "java", "processing", "puzzle-game", "retro-gaming"],
+        "github": "https://github.com/lagosproject/InternetDownloadingAdventure",
+        "liveDemo": "",
+        "playStore": "",
+        "paperUrl": "",
+        "desc": {
+            "en": "Satirical puzzle game set on a retro desktop.",
+            "es": "Juego satírico de puzles ambientado en un escritorio retro.",
+            "fr": "Jeu satirique d’énigmes dans un bureau rétro."
+        }
+    },
+    {
+        "id": "LatinMusicClassifier",
+        "name": "LatinMusicClassifier",
+        "title": "Latin Music Classifier",
+        "category": "ai-vision",
+        "featured": False,
+        "language": "Jupyter Notebook",
+        "frameworks": ["CLAP", "PyTorch"],
+        "stars": 0,
+        "topics": ["audio-classification", "clap-embeddings", "ensemble-learning", "latin-music", "machine-learning", "music-genre-classification", "pytorch", "spotify", "yt-dlp"],
+        "github": "https://github.com/lagosproject/LatinMusicClassifier",
+        "liveDemo": "",
+        "playStore": "",
+        "paperUrl": "",
+        "desc": {
+            "en": "Latin music genre classification using CLAP embeddings and ensemble learning.",
+            "es": "Clasificación de géneros de música latina con embeddings de CLAP y modelos combinados.",
+            "fr": "Classification des genres de musique latine avec des représentations CLAP et un ensemble de modèles."
+        }
+    },
+    {
+        "id": "MusicCore",
+        "name": "MusicCore",
+        "title": "MusicCore",
+        "category": "tools-utilities",
+        "featured": False,
+        "language": "Python",
+        "frameworks": ["Spotify Web API"],
+        "stars": 0,
+        "topics": ["audio-preview", "music", "playlist-management", "python", "spotify", "spotify-api", "spotipy"],
+        "github": "https://github.com/lagosproject/MusicCore",
+        "liveDemo": "",
+        "playStore": "",
+        "paperUrl": "",
+        "desc": {
+            "en": "Python toolkit for managing Spotify playlists and finding audio previews.",
+            "es": "Biblioteca de Python para gestionar listas de Spotify y localizar previsualizaciones de audio.",
+            "fr": "Bibliothèque Python pour gérer les playlists Spotify et retrouver les extraits audio."
+        }
+    },
+    {
+        "id": "MusicManager",
+        "name": "MusicManager",
+        "title": "MusicManager",
+        "category": "tools-utilities",
+        "featured": False,
+        "language": "Python",
+        "frameworks": ["Streamlit", "MusicCore"],
+        "stars": 0,
+        "topics": ["deduplication", "music-tools", "musiccore", "playlist-manager", "python", "spotify", "streamlit"],
+        "github": "https://github.com/lagosproject/MusicManager",
+        "liveDemo": "",
+        "playStore": "",
+        "paperUrl": "",
+        "desc": {
+            "en": "Merge and deduplicate Spotify playlists and sort them by genre.",
+            "es": "Combina listas de Spotify, elimina duplicados y ordénalas por género.",
+            "fr": "Fusionnez les playlists Spotify, supprimez les doublons et triez-les par genre."
+        }
+    },
+    {
+        "id": "Notes",
+        "name": "Notes",
+        "title": "Notes",
+        "category": "android-mobile",
+        "featured": False,
+        "language": "Dart",
+        "frameworks": ["Flutter", "Firebase"],
+        "stars": 0,
+        "topics": ["clean-architecture", "cloud-functions", "dart", "firebase", "firestore", "flutter", "mobile-app", "serverless"],
+        "github": "https://github.com/lagosproject/Notes",
+        "liveDemo": "",
+        "playStore": "",
+        "paperUrl": "",
+        "desc": {
+            "en": "Note-taking app built with Flutter and Firebase.",
+            "es": "Aplicación de notas con Flutter y Firebase.",
+            "fr": "Application de prise de notes avec Flutter et Firebase."
         }
     }
 ]
