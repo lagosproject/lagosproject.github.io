@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Slam Club Privacy Policy</title>
+<style>
+body { max-width: 42rem; margin: 2rem auto; padding: 0 1rem; font: 1rem/1.6 system-ui, sans-serif; color: #222; background: #fff; }
+@media (prefers-color-scheme: dark) { body { color: #ddd; background: #161616; } a { color: #9cc4ff; } }
+</style>
+</head>
+<body>
+<!-- English version of ../privacidad/index.html: change both and docs/privacidad.md together. -->
+<p><a href="../privacidad/" hreflang="es" lang="es">Leer en español</a></p>
+<h1>Slam Club Privacy Policy</h1>
+<p>Last updated: 23 December 2026</p>
+<p>Data controller: LagosProject · Contact: lakescorporation@gmail.com</p>
+<p>Slam Club has no accounts, ads, purchases or analytics tools. When you play against bots or on a local network, the controller receives no data about you. Private rooms over the Internet go through the controller's server, as explained below.</p>
+<h2>Data stored on your device</h2>
+<p>The game stores your preferences: avatar, room, number of bots, sound, reduced motion, vibration and dominant hand. They never leave your device. They are deleted when you uninstall the game or clear its data.</p>
+<h2>Local network games</h2>
+<p>When you create a room, your device announces the port, avatar, seats and room status on the network. Devices connected to that network can see the room and your local IP address. During the game, moves are sent between players without encryption. This data does not go through the controller's servers.</p>
+<h2>Private rooms over the Internet</h2>
+<p>If you create a private room or join one with its code, game messages go through an intermediary server (relay) run by the controller and hosted on Cloudflare. They include moves, the avatar, the state of the game, with the cards each player is allowed to see, and random keys used to recover your seat. The connection to the relay is encrypted. The relay can read the messages in order to deliver them, but does not store or log them.</p>
+<h2>What the relay stores</h2>
+<ul>
+  <li>For each room: the code, a random host key, the number of guests who have joined, and the times the room was created and the host became absent. This is deleted when the room is closed or expires, after 2 hours at most.</li>
+  <li>To limit how many rooms are created from the same connection: a counter and its expiry time, linked to a SHA-256 hash of your IP address (for IPv6, of its /64 block). The address is not stored, but the hash can be reversed by trying addresses, so it is personal data. It is deleted after 24 hours.</li>
+</ul>
+<h2>Your IP address while you use the relay</h2>
+<p>To prevent abuse, the server also keeps your IP address (for IPv6, its /64 block) in memory, without writing it to disk: together with a per-minute request counter, which is discarded when the first request of a later minute arrives or when the server restarts; and, if you join as a guest, for as long as you stay connected to the room.</p>
+<p>The controller uses this data only to make rooms work and to prevent abuse, and does not sell it. Cloudflare provides the server and processes your IP address and connection data under its <a href="https://www.cloudflare.com/privacypolicy/">privacy policy</a>. You can ask for access to or deletion of your data using the contact above.</p>
+<h2>Permissions</h2>
+<p>Internet, for local network games and private rooms. Vibration, optional and off by default.</p>
+<h2>Changes</h2>
+<p>If a new version handles data differently, this policy will be updated first.</p>
+</body>
+</html>
