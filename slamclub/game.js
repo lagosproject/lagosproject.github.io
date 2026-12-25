@@ -66,6 +66,11 @@ function setLang(next) {
   hud();
 }
 
+$('lang').addEventListener('click', () => {
+  setLang(lang === 'es' ? 'en' : 'es');
+  store.set('slam-lang', lang);
+});
+
 // ---------- Trailer: nothing is requested from YouTube until the click ----------
 $('video').addEventListener('click', () => {
   const frame = document.createElement('iframe');
