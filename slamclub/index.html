@@ -1,0 +1,143 @@
+<!doctype html>
+<!-- Landing page for Slam Club. Published copy: lagosproject.github.io/slamclub/ -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Slam Club · Card game of memory and quick hands</title>
+<meta name="description" content="Slam Club is a free card game of memory and quick hands for 2 to 6 players. Play in your browser or on Android, against bots or with friends.">
+<link rel="canonical" href="https://lagosproject.github.io/slamclub/">
+<link rel="icon" href="assets/icon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Slam Club">
+<meta property="og:description" content="Remember your cards. Swap. SLAM! A free card game for 2 to 6 players.">
+<meta property="og:url" content="https://lagosproject.github.io/slamclub/">
+<meta property="og:image" content="https://lagosproject.github.io/slamclub/assets/social.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1a0f0c">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="bg" aria-hidden="true"></canvas>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#"><img src="assets/icon.png" alt="" width="28" height="28">Slam Club</a>
+    <nav>
+      <a href="#try" data-i18n="navTry">Try it</a>
+      <a href="#rules" data-i18n="navRules">Rules</a>
+      <a href="#trailer" data-i18n="videoTitle">Trailer</a>
+    </nav>
+    <button id="lang" type="button" lang="es">Español</button>
+  </div>
+</header>
+
+<main class="wrap">
+<section class="hero">
+  <div>
+    <h1><span data-i18n="h1a">Remember.</span><span data-i18n="h1b">Swap.</span><span data-i18n="h1c">Slam.</span></h1>
+    <p class="lead" data-i18n="intro">A free card game of memory and quick hands for 2 to 6 players.</p>
+    <p class="cta">
+      <a class="btn primary" href="https://lagosproject.itch.io/slam-club" data-i18n="playWeb">Play in your browser</a>
+      <a class="btn" href="https://play.google.com/store/apps/details?id=com.lagosproject.slamclub" data-i18n="playAndroid">Get it on Google Play</a>
+    </p>
+  </div>
+  <div class="fan" aria-hidden="true">
+    <img src="assets/cards/Spades_13.png" alt="">
+    <img src="assets/cards/Card_Back.png" alt="">
+    <img src="assets/cards/Hearts_7.png" alt="">
+    <img class="word" src="assets/slam.png" alt="">
+  </div>
+</section>
+
+<section id="trailer" class="shot">
+  <button id="video" type="button" aria-label="Play the trailer"><img src="assets/trailer.jpg" alt="" width="960" height="540"><span aria-hidden="true">▶</span></button>
+  <p class="note" data-i18n="videoNote">The video loads from YouTube when you press play.</p>
+</section>
+
+<section class="split drill" id="try">
+  <div class="aside">
+    <h2 data-i18n="tryTitle">Got the reflexes?</h2>
+    <p data-i18n="tryText">Memorise your cards. When one with the same rank lands on the pile, tap yours before the raccoon does. Here you see all four. Empty your hand to clear the round.</p>
+    <p class="note" data-i18n="keys">On a keyboard, keys 1 to 6 slam the card in that position.</p>
+  </div>
+  <div id="game">
+    <div class="hud">
+      <span id="hearts" aria-label="Lives"></span>
+      <span><span data-i18n="round">Round</span> <b id="round">1</b></span>
+      <span><span data-i18n="score">Score</span> <b id="score">0</b></span>
+      <button id="mute" type="button" aria-pressed="false">♪</button>
+    </div>
+    <p class="msg" id="msg" role="status" aria-live="polite"></p>
+    <div class="table" id="table">
+      <div class="row">
+      <div class="seat"><img src="assets/raccoon.png" alt="" width="52" height="52"><span data-i18n="rival">Rival</span></div>
+      <div class="centre">
+        <div class="pile" id="pile"></div>
+        <div class="timer" id="timer"><i></i></div>
+      </div>
+      <div class="seat"><img src="assets/fox.png" alt="" width="52" height="52"><span data-i18n="you">You</span></div>
+      </div>
+      <div class="hand" id="hand"></div>
+      <img id="burst" src="assets/slam.png" alt="">
+      <div class="overlay" id="overlay">
+        <p id="overTitle" data-i18n="ready">Ready to slam?</p>
+        <p id="overText"></p>
+        <button class="btn gold" id="start" type="button" data-i18n="start">Start</button>
+        <a class="btn" id="overPlay" href="https://lagosproject.itch.io/slam-club" data-i18n="full" hidden>Play the full game</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="split" id="rules">
+  <div class="aside"><h2 data-i18n="howTitle">How to play</h2></div>
+  <ol class="rows steps">
+      <li><h3 data-i18n="s1t">Remember</h3><p data-i18n="s1">You get four face-down cards and see two of them once.</p></li>
+      <li><h3 data-i18n="s2t">Swap or discard</h3><p data-i18n="s2">Draw a card. Keep it in place of one of yours, or throw it away.</p></li>
+      <li><h3 data-i18n="s3t">Slam</h3><p data-i18n="s3">Same rank as the discard? Drag yours onto it. Right: one card less. Wrong: one card more.</p></li>
+      <li><h3 data-i18n="s4t">Win</h3><p data-i18n="s4">Call the last round when you think you are lowest. Fewest points wins: aces are 1, kings 13 and jokers −1.</p></li>
+  </ol>
+</section>
+
+<section class="split">
+  <div class="aside"><h2 data-i18n="powersTitle">Six powers</h2></div>
+  <ul class="rows powers">
+      <li><b>8</b><img src="assets/power8.png" alt=""><span data-i18n="p8">Peek at a rival's card.</span></li>
+      <li><b>9</b><img src="assets/power9.png" alt=""><span data-i18n="p9">Swap two rivals' cards, unseen.</span></li>
+      <li><b>10</b><img src="assets/power10.png" alt=""><span data-i18n="p10">Peek at two rivals' cards and decide whether to swap them.</span></li>
+      <li><b>J</b><img src="assets/power11.png" alt=""><span data-i18n="p11">Peek at one of yours.</span></li>
+      <li><b>Q</b><img src="assets/power12.png" alt=""><span data-i18n="p12">Swap one of yours with a rival's, unseen.</span></li>
+      <li><b>K</b><img src="assets/power13.png" alt=""><span data-i18n="p13">Peek at yours and a rival's, then decide whether to swap.</span></li>
+  </ul>
+</section>
+
+<section class="split">
+  <div class="aside"><h2 data-i18n="modesTitle">Play it your way</h2></div>
+  <ul class="rows modes">
+    <li data-i18n="m1">Against bots, offline</li>
+    <li data-i18n="m2">With friends on the same Wi-Fi</li>
+    <li data-i18n="m3">Far apart, in a private room with a code</li>
+    <li data-i18n="m4">Guided practice to learn as you play</li>
+    <li data-i18n="m5">Six pixel art rooms</li>
+    <li data-i18n="m6">No ads, no purchases, no account</li>
+  </ul>
+</section>
+
+<section class="end">
+  <h2 data-i18n="endTitle">Your turn.</h2>
+    <p class="cta">
+      <a class="btn primary" href="https://lagosproject.itch.io/slam-club" data-i18n="playWeb">Play in your browser</a>
+      <a class="btn" href="https://play.google.com/store/apps/details?id=com.lagosproject.slamclub" data-i18n="playAndroid">Get it on Google Play</a>
+    </p>
+</section>
+</main>
+
+<footer class="wrap">
+  <p><a id="privacy" href="https://lagosproject.github.io/slamclub/privacy/" data-i18n="privacy">Privacy policy</a> · <a href="mailto:lakescorporation@gmail.com" data-i18n="contact">Contact</a> · <a href="https://lagosproject.github.io/">LagosProject</a></p>
+  <p data-i18n="credits">Credits</p>
+  <p>Cards: <a href="https://nikoichu.itch.io/pixel-cards-free">Pixel Cards FREE</a> by Nikoichu, <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a> (scaled). Tavern art in the game: <a href="https://fflann.itch.io/cozy-tavern-free">Cozy Tavern Free</a> by Fflann. Trailer music: “Hot Swing” by <a href="https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100202">Kevin MacLeod</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> (normalised and faded). Slam sound from CC0 recordings by <a href="https://freesound.org/s/541886/">carlsburgh</a> and <a href="https://freesound.org/s/873248/">harrisonlace</a>. Fonts: Pixel Operator (CC0) and Geist (SIL OFL). Some art, voices and audio in the game were made with generative AI tools.</p>
+</footer>
+<script src="bg.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
